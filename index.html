@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cẩm nang EQ thực chiến cho nhà quản lý | The New Leaders</title>
+<meta name="description" content="Tải miễn phí EQ Handbook của The New Leaders: sơ đồ, bảng đối chiếu và checklist giúp nhà quản lý giữ bình tĩnh và góp ý hiệu quả.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}
+/* ===== 1. hero ===== */
+.s1{--paper:#FAF7F3;--ink:#141110;--soft:#5f5853;--or:#FF5F36;--or-h:#ff7650;--or-t:#B8370F;--ye:#FFC200;--line:#ded6cb;--field:#8c837c;--err:#b3261e;--d:"Be Vietnam Pro",Arial,sans-serif}
+.s1 *{box-sizing:border-box;min-width:0}
+.s1{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.s1 h1,.s1 h2,.s1 p,.s1 ul{margin:0}
+.s1 ul{padding:0;list-style:none}
+.s1 [hidden]{display:none!important}
+.s1 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.s1 .page{min-height:min(100svh,1080px);display:flex;flex-direction:column}
+.s1 .hd{height:72px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 max(40px,calc((100vw - 1280px)/2));border-bottom:1px solid var(--line)}
+.s1 .hd img{display:block;height:34px}
+.s1 .jump{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);color:var(--ink);font:600 15px var(--d);text-decoration:none;transition:background .18s,color .18s}
+.s1 .jump svg{transition:transform .18s}
+.s1 .jump:hover{background:var(--ink);color:#fff}
+.s1 .jump:hover svg{transform:translateY(2px)}
+.s1 .hero{flex:1;display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr)}
+.s1 .stage{position:relative;overflow:hidden;display:grid;place-items:center;padding:40px;background:radial-gradient(120% 95% at 82% 12%,#FF5F36 0%,#d8481f 24%,#8f3219 47%,#3a190e 72%,#141110 100%)}
+.s1 .tx{display:flex;flex-direction:column;justify-content:center;padding:28px max(40px,calc((100vw - 1280px)/2)) 28px clamp(40px,5vw,76px)}
+.s1 .book{--w:clamp(250px,25vw,430px);--t:40px;width:var(--w);height:calc(var(--w)*1.36);perspective:1700px;transition:transform .35s ease}
+.s1 .book{position:relative;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.s1 .book.keo{cursor:grabbing}
+.s1 .b3{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(3deg)}
+.s1 .b3>*,.s1 .mt{position:absolute;top:0}
+.s1 .front,.s1 .back,.s1 .gay,.s1 .mt{backface-visibility:hidden}
+.s1 .bia,.s1 .la{inset:0;transform-style:preserve-3d;transform-origin:0 50%}
+.s1 .bia{transform:translateZ(calc(var(--t)/2))}
+.s1 .la{inset:.6% .8% .6% 0;transform:translateZ(calc(var(--t)/2 - 1px))}
+.s1 .mt{inset:0;background:#fff;overflow:hidden}
+.s1 .mt.sau{transform:rotateY(180deg)}
+.s1 .mt img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.s1 .mt::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000002e 0,#0000000f 5%,#0000 14%)}
+.s1 .mt.sau::after{transform:scaleX(-1)}
+.s1 .cuoi{inset:.6% .8% .6% 0;transform:translateZ(calc(var(--t)/2 - 2px));background:linear-gradient(90deg,#0000002e 0,#0000000f 5%,#0000 14%),#FAF7F3;container-type:inline-size;display:flex;flex-direction:column;justify-content:center;padding:0 9% 0 13%}
+.s1 .cuoi b,.s1 .cuoi i{text-wrap:balance}
+.s1 .cuoi b{font:700 11.5cqw/1.14 var(--d);letter-spacing:-.03em}
+.s1 .cuoi i{font:400 max(11px,5.6cqw)/1.45 Mulish,Arial,sans-serif;margin:5cqw 0 6cqw}
+.s1 .tai{align-self:flex-start;font:700 max(12px,6cqw)/1.3 var(--d);padding:8px 0;text-decoration:underline;text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:4px;cursor:pointer}
+.s1 .lat{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);min-height:44px;padding:0 18px;border:1.5px solid #ffffffb3;background:#14111066;color:#fff;font:600 15px var(--d);white-space:nowrap;cursor:pointer;transition:background .18s,color .18s}
+.s1 .lat:hover{background:#fff;color:#141110}
+.s1 .lat:focus-visible{outline-color:#fff}
+.s1 .nghe{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.s1 .front{position:absolute;inset:0;background:linear-gradient(90deg,#00000018 0,#0000 3.5%,#0000000d 5%,#0000 7%),#FAF7F3;padding:9% 9% 9% 12%;display:flex;flex-direction:column;container-type:inline-size;overflow:hidden}
+.s1 .back{inset:0;transform:rotateY(180deg) translateZ(calc(var(--t)/2));background:linear-gradient(270deg,#00000018 0,#0000 3.5%,#0000000d 5%,#0000 7%),#FAF7F3;display:grid;place-items:center;border-bottom:calc(var(--t)*.6) solid var(--or)}
+.s1 .back img{width:42%;height:auto}
+.s1 .gay{left:calc(var(--t)/-2);width:var(--t);height:100%;transform:rotateY(-90deg);background:linear-gradient(90deg,#0002,#0000 25% 75%,#0002),var(--or);display:grid;place-items:center}
+.s1 .gay span{writing-mode:vertical-rl;white-space:nowrap;font:700 calc(var(--t)*.42)/1 var(--d);letter-spacing:.02em;color:#141110}
+.s1 .tren,.s1 .duoi{left:.6%;width:98.6%;height:calc(var(--t) - 3px);background:repeating-linear-gradient(0deg,#efe7dc 0 2px,#d9cebf 2px 3px)}
+.s1 .tren{top:calc(var(--t)/-2 + 1.5px + .8%);transform:rotateX(90deg)}
+.s1 .duoi{top:auto;bottom:calc(var(--t)/-2 + 1.5px + .8%);transform:rotateX(-90deg)}
+.s1 .bong{position:absolute;inset:6% 0 -5% 0;background:#0b0705;opacity:.55;filter:blur(30px);pointer-events:none}
+.s1 .edge{top:.8%;height:98.4%;width:calc(var(--t) - 3px);left:calc(100% - var(--t)/2 - 1.5px);transform:rotateY(90deg);background:linear-gradient(90deg,#cfc4b5,#f1eae0 22%,#e2d8ca 55%,#efe7dc 80%,#c9bdad)}
+.s1 .front img{width:34cqw;height:auto;display:block}
+.s1 .lbl{align-self:flex-start;margin-top:auto;background:var(--ye);font:700 max(10px,4.1cqw)/1 var(--d);padding:2.4cqw 3cqw}
+.s1 .ttl{font:700 20.5cqw/.94 var(--d);letter-spacing:-.045em;margin-top:5cqw}
+.s1 .wave{position:absolute;left:0;right:0;top:27%;width:100%;height:auto;display:block}
+.s1 .wave path{fill:none;stroke:var(--or);stroke-width:5;stroke-linejoin:round;stroke-linecap:butt}
+.s1 .eb{font:600 13px/1.4 var(--d);letter-spacing:.06em;color:var(--or-t);margin-bottom:12px}
+.s1 h1{font:700 clamp(34px,3.35vw,48px)/1.14 var(--d);letter-spacing:-.03em;text-wrap:balance}
+.s1 .lead{font-size:18px;line-height:1.5;color:var(--soft);margin-top:14px;max-width:58ch;text-wrap:pretty}
+.s1 .ben{margin-top:18px;display:grid;gap:10px}
+.s1 .ben li{display:grid;grid-template-columns:32px 1fr;gap:14px;align-items:center;line-height:1.4;text-wrap:balance}
+.s1 .ben svg{width:32px;height:32px;padding:6px;background:#ffe2d8;stroke:var(--ink);fill:none;stroke-width:1.7;stroke-linecap:square}
+.s1 .fw{margin-top:22px;padding-top:20px;border-top:2px solid var(--ink);min-height:268px}
+.s1 form{display:grid;gap:14px}
+.s1 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.s1 .fi label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.s1 .fi input:not([type=checkbox]),.s1 .fi select{width:100%;height:50px;border:1px solid var(--field);border-radius:0;background-color:#fff;color:var(--ink);font:16px Mulish,Arial,sans-serif;padding:0 14px;transition:border-color .15s,box-shadow .15s}
+.s1 .fi select{appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23141110' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 14px center}
+.s1 .fi input::placeholder{color:#716862;opacity:1}
+.s1 .fi input:not([type=checkbox]):hover,.s1 .fi select:hover{border-color:var(--ink)}
+.s1 .fi input:not([type=checkbox]):focus,.s1 .fi select:focus{outline:0;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.s1 [aria-invalid=true]:not([type=checkbox]){border-color:var(--err)!important}
+.s1 .fi label.ok{display:flex;gap:11px;font-weight:400;margin:0;cursor:pointer;line-height:1.4}
+.s1 .ok input{appearance:none;flex:none;width:20px;height:20px;margin:1px 0 0;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+.s1 .ok input:checked{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M3.5 8.8l3.4 3.4 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E")}
+.s1 .er{color:var(--err);font-size:14px;font-weight:600;margin-top:5px}
+.s1 .btn{min-height:56px;border:0;border-radius:0;background:var(--or);color:var(--ink);font:700 17px var(--d);cursor:pointer;padding:12px 20px;transition:background .15s,transform .15s}
+.s1 .btn:hover{background:var(--or-h);transform:translateY(-1px)}
+.s1 .btn:active{transform:translateY(1px)}
+.s1 .sm{font-size:14px;color:var(--soft)}
+.s1 h2{font:600 21px/1.3 var(--d);letter-spacing:-.015em}
+.s1 h2:focus{outline:0}
+.s1 .lui{justify-self:start;min-height:44px;background:none;border:0;padding:0;font:600 15px Mulish,Arial,sans-serif;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:4px;text-decoration-thickness:2px;margin-top:-6px}
+.s1 .lui:hover{color:var(--or-t)}
+@media(prefers-reduced-motion:no-preference){
+.s1 .book{animation:fd .5s ease-out both}
+.s1 .wave path{stroke-dasharray:1;animation:dr 1.3s 1.1s ease-out both}
+.s1 .in{animation:up .55s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--i)*70ms + 80ms)}
+.s1 .sw{animation:sl .3s ease-out both}
+}
+@keyframes fd{from{opacity:0}}
+@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes sl{from{opacity:0;transform:translateX(24px)}}
+@media(max-width:900px){
+.s1 .hd{height:64px;padding:0 20px}
+.s1 .hd img{height:29px}
+.s1 .jump{padding:0 14px}
+.s1 .hero{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+.s1 .stage{padding:28px 20px 88px}
+.s1 .book{--w:172px;--t:20px}
+.s1 .tx{padding:28px 20px 44px;justify-content:start}
+.s1 h1{font-size:clamp(29px,7.9vw,44px)}
+.s1 .lead{font-size:17px}
+}
+@media(max-width:560px){
+.s1 .ben li{align-items:start}
+.s1 .two{grid-template-columns:1fr}
+.s1 .btn{font-size:16px}
+}
+@media(min-width:901px) and (max-height:790px){
+.s1 .lead{font-size:17px;margin-top:10px}
+.s1 .ben{margin-top:14px;gap:7px}
+.s1 .fw{margin-top:16px;padding-top:16px}
+.s1 .tx{padding-block:18px}
+.s1 h1{font-size:clamp(32px,3vw,42px)}
+}
+/* ===== 2. trust ===== */
+.s2{--paper:#FAF7F3;--ink:#141110;--soft:#5f5853;--or:#FF5F36;--or-t:#B8370F;--line:#ded6cb;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+.s2 *{box-sizing:border-box;min-width:0}
+.s2{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+.s2 dl,.s2 dd,.s2 ul{margin:0;padding:0;list-style:none}
+.s2 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.s2 .trust{background:#fff;border-block:1px solid var(--line);overflow:hidden}
+.s2 .nums{display:grid;grid-template-columns:repeat(3,1fr);padding:52px var(--x) 44px}
+.s2 .nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:12px;padding-left:36px;border-left:1px solid var(--line)}
+.s2 .nums div:first-child{padding-left:0;border:0}
+.s2 .nums dd{font:700 clamp(52px,5.300vw,76px)/1 var(--d);letter-spacing:-.045em;color:var(--or);font-variant-numeric:lining-nums}
+.s2 .nums dt{font-size:18px;line-height:1.4;color:var(--soft);text-wrap:balance}
+.s2 .strip{display:flex;align-items:center;border-top:1px solid var(--line);background:var(--paper);padding-right:calc(var(--x) - 12px)}
+.s2 .track{flex:1;overflow:hidden;padding:26px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.s2 .row{display:flex;width:max-content;animation:mq 45s linear infinite}
+.s2 .track:hover .row,.s2 .stop .row{animation-play-state:paused}
+.s2 .set{display:flex;align-items:center;gap:68px;padding-right:68px;height:44px}
+.s2 .set li{flex:none}
+.s2 .set img{display:block;height:calc(var(--h)*1px);width:auto;filter:grayscale(1);opacity:.72;transition:filter .25s,opacity .25s}
+.s2 .set img:hover{filter:none;opacity:1}
+.s2 .pz{flex:none;width:44px;height:44px;margin-left:12px;border:0;background:none;color:var(--soft);cursor:pointer;display:grid;place-items:center;transition:color .15s}
+.s2 .pz:hover{color:var(--ink)}
+.s2 .pz .pl{display:none}
+.s2 .stop .pz .pl{display:block}
+.s2 .stop .pz .pa{display:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:900px){
+.s2{--x:20px}
+.s2 .nums dt{font-size:16px}
+.s2 .nums div{padding-left:20px}
+.s2 .set{gap:44px;padding-right:44px;height:36px}
+.s2 .set img{height:calc(var(--h)*.8px)}
+.s2 .track{padding:20px 0}
+.s2 .strip{padding-right:8px}
+.s2 .pz{margin-left:0}
+}
+@media(max-width:640px){
+.s2 .nums{grid-template-columns:1fr;padding-block:12px}
+.s2 .nums div{flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:16px;padding:16px 0;border:0}
+.s2 .nums div+div{border-top:1px solid var(--line)}
+.s2 .nums dd{font-size:38px;width:128px;flex:none}
+}
+@media(prefers-reduced-motion:reduce){
+.s2 .row{animation:none;width:auto}
+.s2 .set[aria-hidden]{display:none}
+.s2 .set{flex-wrap:wrap;justify-content:center;height:auto;gap:24px 48px;padding:0 var(--x)}
+.s2 .track{mask-image:none;-webkit-mask-image:none}
+.s2 .pz{display:none}
+.s2 .strip{padding:0}
+}
+/* ===== 3. usecase ===== */
+.s3{--paper:#FAF7F3;--ink:#141110;--soft:#5f5853;--or:#FF5F36;--tint:#ffe9e1;--line:#ded6cb;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+.s3 *{box-sizing:border-box;min-width:0}
+.s3{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.s3 h2,.s3 h3,.s3 p{margin:0}
+.s3 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.s3 .use{padding:92px var(--x) 100px}
+.s3 .top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px}
+.s3 h2{font:700 clamp(32px,3.35vw,48px)/1.16 var(--d);letter-spacing:-.03em}
+.s3 .up{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 22px;border:1.5px solid var(--ink);color:var(--ink);font:600 16px var(--d);text-decoration:none;transition:background .18s,color .18s}
+.s3 .up svg{transition:transform .18s}
+.s3 .up:hover{background:var(--ink);color:#fff}
+.s3 .up:hover svg{transform:translateY(-2px)}
+.s3 table{width:100%;border-collapse:collapse;table-layout:fixed}
+.s3 th,.s3 td{text-align:left;vertical-align:middle;font-weight:400}
+.s3 .c1{width:24%}
+.s3 .c2{width:36%}
+.s3 thead th{font-size:15px;font-weight:700;color:var(--soft);padding:14px 40px 14px 0}
+.s3 thead th:last-child,.s3 tbody td:last-child{padding-left:32px}
+.s3 tbody tr{border-top:1px solid var(--line)}
+.s3 tbody tr:first-child{border-top:2px solid var(--ink)}
+.s3 tbody tr:last-child{border-bottom:1px solid var(--line)}
+.s3 tbody th,.s3 tbody td{padding:30px 40px 30px 0}
+.s3 tbody td:last-child{background:var(--tint);padding-right:32px}
+.s3 h3{font:700 23px/1.3 var(--d);letter-spacing:-.02em}
+.s3 h3 span{display:block;font-weight:400;font-size:17px;letter-spacing:-.01em;color:var(--soft);margin-top:3px}
+.s3 td p{font-size:18px;line-height:1.5;text-wrap:balance}
+.s3 .get{display:grid;grid-template-columns:84px 1fr;gap:24px;align-items:center}
+.s3 .get p{font-weight:700;line-height:1.45}
+.s3 .get svg{display:block;width:84px;height:84px;background:#fff}
+.s3 .lb{display:none}
+.s3 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:1100px){
+.s3 .get{grid-template-columns:64px 1fr;gap:16px}
+.s3 .get svg{width:64px;height:64px}
+.s3 tbody th,.s3 tbody td{padding-right:24px}
+.s3 thead th:last-child,.s3 tbody td:last-child{padding-left:20px}
+.s3 tbody td:last-child{padding-right:20px}
+.s3 td p{font-size:17px}
+.s3 h3{font-size:20px}
+.s3 h3 span{font-size:16px}
+}
+@media(max-width:900px){
+.s3 .use{padding:56px 20px 64px}
+.s3{--x:20px}
+.s3 .top{display:block;margin-bottom:28px}
+.s3 h2{font-size:clamp(28px,7.600vw,40px);text-wrap:balance}
+.s3 table,.s3 tbody,.s3 tr,.s3 th,.s3 td{display:block;width:auto}
+.s3 thead{display:none}
+.s3 tbody tr,.s3 tbody tr:first-child{border-top:2px solid var(--ink);padding:20px 0 32px}
+.s3 tbody tr:last-child{border-bottom:0;padding-bottom:0}
+.s3 tbody th,.s3 tbody td,.s3 tbody td:last-child{padding:0}
+.s3 tbody td{margin-top:14px}
+.s3 tbody td:last-child{padding:16px;margin-top:18px}
+.s3 .lb{display:block;font-size:14px;font-weight:700;color:var(--soft);margin-bottom:3px}
+.s3 .up{display:flex;margin-top:20px}
+.s3 h3{font-size:22px}
+}
+/* ===== 4. peek ===== */
+.s4{--field:#8c837c;--err:#b3261e;--or-h:#ff7650;--or-t:#B8370F;--paper:#FAF7F3;--sand:#EFE8DD;--ink:#141110;--soft:#5f5853;--or:#FF5F36;--ye:#FFC200;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+.s4 *{box-sizing:border-box;min-width:0}
+.s4{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:var(--sand);-webkit-font-smoothing:antialiased}
+.s4 h2,.s4 p,.s4 ul{margin:0;padding:0;list-style:none}
+.s4 button{font:inherit;color:inherit;cursor:pointer}
+.s4 :focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.s4 .peek{background:var(--sand);padding:72px var(--x) 72px;overflow:hidden}
+.s4 h2{font:700 clamp(32px,3.35vw,48px)/1.16 var(--d);letter-spacing:-.03em;text-wrap:balance}
+.s4 .lead{font-size:19px;color:var(--soft);margin-top:14px;text-wrap:pretty}
+.s4 .m{display:grid;grid-template-columns:minmax(0,27fr) minmax(0,73fr);gap:44px;align-items:center;margin-top:48px}
+.s4 .book{--w:clamp(190px,20.500vw,296px);--t:32px;width:var(--w);height:calc(var(--w)*1.36);perspective:1700px;margin:0 auto 52px 6px}
+.s4 .b3{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(3deg)}
+.s4 .front,.s4 .edge,.s4 .back{position:absolute;top:0}
+.s4 .front{inset:0;transform:translateZ(calc(var(--t)/2));background:linear-gradient(90deg,#00000018 0,#0000 3.5%,#0000000d 5%,#0000 7%),#FAF7F3;padding:9% 9% 9% 12%;display:flex;flex-direction:column;container-type:inline-size;overflow:hidden}
+.s4 .back{inset:0;transform:translateZ(calc(var(--t)/-2));background:#e9e1d6;box-shadow:-14px 26px 44px 4px #14111055}
+.s4 .edge{top:.8%;height:98.4%;width:calc(var(--t) - 3px);left:calc(100% - var(--t)/2 - 1.5px);transform:rotateY(90deg);background:linear-gradient(90deg,#cfc4b5,#f1eae0 22%,#e2d8ca 55%,#efe7dc 80%,#c9bdad)}
+.s4 .front img{width:34cqw;height:auto;display:block}
+.s4 .lbl{align-self:flex-start;margin-top:auto;background:var(--ye);font:700 max(8px,4.1cqw)/1 var(--d);padding:2.4cqw 3cqw;white-space:nowrap}
+.s4 .ttl{font:700 20.5cqw/.94 var(--d);letter-spacing:-.045em;margin-top:5cqw}
+.s4 .wave{position:absolute;left:0;right:0;top:27%;width:100%;height:auto}
+.s4 .wave path{fill:none;stroke:var(--or);stroke-width:5;stroke-linejoin:round}
+.s4 .fan{display:grid;grid-template-columns:repeat(3,1fr)}
+.s4 .fan li{position:relative;margin:0 7px}
+.s4 .fan li:nth-child(2){z-index:1}
+.s4 .pg{display:block;position:relative;width:100%;padding:0;border:0;background:#fff;box-shadow:0 1px 2px #14111026,0 16px 34px #1411102e;cursor:zoom-in;transition:transform .28s cubic-bezier(.2,.75,.25,1),box-shadow .28s}
+.s4 .pg img{display:block;width:100%;height:auto}
+.s4 .fan li:nth-child(1) .pg{transform:rotate(-3.500deg) translateY(8px)}
+.s4 .fan li:nth-child(2) .pg{transform:translateY(-12px)}
+.s4 .fan li:nth-child(3) .pg{transform:rotate(3.500deg) translateY(8px)}
+.s4 .fan li:hover,.s4 .fan li:focus-within{z-index:2}
+.s4 .fan .pg:hover,.s4 .fan .pg:focus-visible{transform:translateY(-14px) scale(1.07)!important;box-shadow:0 2px 4px #14111026,0 28px 54px #14111047}
+.s4 .zm{position:absolute;right:12px;bottom:12px;width:40px;height:40px;display:grid;place-items:center;background:var(--ink);color:#fff}
+.s4 .fan p{font:600 17px/1.4 var(--d);letter-spacing:-.01em;text-align:center;text-wrap:balance;padding:0 20px;margin-top:38px}
+.s4 dialog{border:0;padding:0;margin:auto;background:none;max-width:none;max-height:none;width:min(94vw,860px);color:#fff}
+.s4 dialog::backdrop{background:#141110f0}
+.s4 .dh{display:flex;align-items:center;gap:8px;min-height:56px}
+.s4 .dh p{flex:1;font:600 16px/1.35 var(--d)}
+.s4 .dh button{flex:none;width:44px;height:44px;display:grid;place-items:center;border:1.5px solid #ffffff80;background:none;color:#fff;transition:background .15s,color .15s}
+.s4 .dh button:hover{background:#fff;color:var(--ink)}
+.s4 dialog :focus-visible{outline-color:#fff}
+.s4 .dv{max-height:calc(100dvh - 90px);overflow:auto;background:#fff}
+.s4 .dv img{display:block;width:100%;height:auto}
+.s4 .get{background:#fff;border-top:2px solid var(--ink);margin-top:44px;padding:28px 32px 22px}
+.s4 .get form{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;align-items:start}
+.s4 h3{margin:0;font:700 23px/1.25 var(--d);letter-spacing:-.02em;text-wrap:balance}
+.s4 h3:focus{outline:0}
+.s4 .gt p{color:var(--soft);margin-top:6px;overflow-wrap:anywhere}
+.s4 .gf{display:grid;grid-template-columns:1fr 1fr auto;gap:12px 14px;align-items:start}
+.s4 .wide{grid-column:1/-1;min-height:44px;display:flex;flex-direction:column;justify-content:center}
+.s4 .get .btn{min-height:50px;margin-top:29px;font-size:16px;white-space:nowrap}
+.s4 .get .lui{margin:0;align-self:flex-start}
+.s4 .fi label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.s4 .fi input:not([type=checkbox]),.s4 .fi select{width:100%;height:50px;border:1px solid var(--field);border-radius:0;background-color:#fff;color:var(--ink);font:16px Mulish,Arial,sans-serif;padding:0 14px;transition:border-color .15s,box-shadow .15s}
+.s4 .fi select{appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23141110' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 14px center}
+.s4 .fi input::placeholder{color:#716862;opacity:1}
+.s4 .fi input:not([type=checkbox]):hover,.s4 .fi select:hover{border-color:var(--ink)}
+.s4 .fi input:not([type=checkbox]):focus,.s4 .fi select:focus{outline:0;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.s4 [aria-invalid=true]:not([type=checkbox]){border-color:var(--err)!important}
+.s4 .fi label.ok{display:flex;gap:11px;font-weight:400;margin:0;cursor:pointer;line-height:1.4}
+.s4 .ok input{appearance:none;flex:none;width:20px;height:20px;margin:1px 0 0;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+.s4 .ok input:checked{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M3.5 8.8l3.4 3.4 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E")}
+.s4 .er{color:var(--err);font-size:14px;font-weight:600;margin-top:5px}
+.s4 .btn{min-height:56px;border:0;border-radius:0;background:var(--or);color:var(--ink);font:700 17px var(--d);cursor:pointer;padding:12px 20px;transition:background .15s,transform .15s}
+.s4 .btn:hover{background:var(--or-h);transform:translateY(-1px)}
+.s4 .btn:active{transform:translateY(1px)}
+.s4 .lui{justify-self:start;min-height:44px;background:none;border:0;padding:0;font:600 15px Mulish,Arial,sans-serif;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:4px;text-decoration-thickness:2px;margin-top:-6px}
+.s4 .lui:hover{color:var(--or-t)}
+.s4 [hidden]{display:none!important}
+.s4 .sw{animation:sl .3s ease-out both}
+@keyframes sl{from{opacity:0;transform:translateX(24px)}}
+@media(max-width:1180px){
+.s4 .get form{grid-template-columns:1fr;gap:18px}
+}
+@media(max-width:900px){
+.s4{--x:20px}
+.s4 .peek{padding:56px 0 60px}
+.s4 h2,.s4 .lead{padding:0 20px}
+.s4 h2{font-size:clamp(28px,7.600vw,40px)}
+.s4 .lead{font-size:17px}
+.s4 .m{grid-template-columns:1fr;gap:32px;margin-top:32px}
+.s4 .book{--w:150px;--t:18px;margin:0 auto}
+.s4 .fan{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 28px;scrollbar-width:none}
+.s4 .fan::-webkit-scrollbar{display:none}
+.s4 .fan li{flex:0 0 min(78%,340px);margin:0;scroll-snap-align:center}
+.s4 .fan li .pg,.s4 .fan .pg:hover{transform:none!important}
+.s4 .fan p{margin-top:16px;text-align:left;padding:0}
+}
+@media(max-width:900px){
+.s4 .get{margin:20px 20px 0;padding:24px 20px 18px}
+}
+@media(max-width:700px){
+.s4 .gf{grid-template-columns:1fr;gap:14px}
+.s4 .gf .fi.wide{order:1}
+.s4 .gf .btn{order:2;margin-top:0!important;width:100%;white-space:normal}
+.s4 .gf div.wide:not(.fi){order:3}
+.s4 dialog{width:100vw;height:100dvh}
+.s4 .dh{padding:6px 12px}
+.s4 .dv{height:calc(100dvh - 72px);max-height:none}
+.s4 .dv img{width:760px}
+}
+@media(prefers-reduced-motion:reduce){
+.s4 .pg{transition:none}
+.s4 .sw{animation:none}
+}
+/* ===== 5. bridge ===== */
+.s5{--ink:#141110;--mut:#d3cbc5;--or:#FF5F36;--or-h:#ff7650;--ye:#FFC200;--ln:#ffffff38;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+.s5 *{box-sizing:border-box;min-width:0}
+.s5{font:16px/1.5 Mulish,Arial,sans-serif;color:#fff;background:var(--ink);-webkit-font-smoothing:antialiased}
+.s5 h2,.s5 p,.s5 ul,.s5 figure,.s5 blockquote{margin:0;padding:0;list-style:none}
+.s5 :focus-visible{outline:3px solid #fff;outline-offset:3px}
+.s5 .br{display:grid;grid-template-columns:minmax(0,56fr) minmax(0,44fr);grid-template-areas:"ph tx" "sd tx";grid-template-rows:auto 1fr;background:radial-gradient(60% 70% at 78% 30%,rgba(255,79,33,.30),transparent 60%),radial-gradient(40% 50% at 8% 100%,rgba(255,79,33,.12),transparent 70%),var(--ink)}
+.s5 .ph{grid-area:ph;position:relative;z-index:1}
+.s5 .ph img{display:block;width:100%;aspect-ratio:1720/955;height:auto;object-fit:cover}
+.s5 .tx{grid-area:tx;display:flex;flex-direction:column;justify-content:center;padding:64px var(--x) 64px clamp(36px,4.500vw,64px)}
+.s5 .eb{font:600 13px/1.4 var(--d);letter-spacing:.06em;color:var(--ye);margin-bottom:14px}
+.s5 h2{font:700 clamp(30px,2.900vw,42px)/1.18 var(--d);letter-spacing:-.03em;text-wrap:balance}
+.s5 .lead{font-size:18px;color:var(--mut);margin-top:16px;text-wrap:pretty}
+.s5 .date{margin-top:30px;padding-top:26px;border-top:1px solid var(--ln)}
+.s5 .date b{display:block;font:700 clamp(38px,3.700vw,54px)/1.05 var(--d);letter-spacing:-.04em}
+.s5 .date span{display:block;font-size:17px;margin-top:8px}
+.s5 .fx{display:grid;gap:7px;margin:18px 0 20px;color:var(--mut)}
+.s5 .fx li{display:flex;gap:10px;align-items:baseline}
+.s5 .fx b{color:#fff}
+.s5 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;align-self:flex-start;min-height:56px;padding:12px 24px;background:var(--or);color:var(--ink);font:700 17px/1.25 var(--d);text-decoration:none;text-align:center;transition:background .15s,transform .15s}
+.s5 .btn span{text-wrap:balance}
+.s5 .btn svg{flex:none;transition:transform .18s}
+.s5 .btn:hover{background:var(--or-h);transform:translateY(-1px)}
+.s5 .btn:hover svg{transform:translateX(3px)}
+.s5 .btn:active{transform:translateY(1px)}
+.s5 .seal{position:absolute;right:-38px;top:24px;width:112px;padding:0;border:0;background:none;cursor:pointer;filter:drop-shadow(0 8px 18px #0008);transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.s5 .ph .seal img{width:100%;aspect-ratio:auto;height:auto}
+.s5 .seal:hover{transform:scale(1.06)}
+.s5 .ce{display:grid;grid-template-columns:108px 1fr;gap:16px;align-items:center;width:100%;max-width:440px;margin-bottom:28px;padding:10px;border:1px solid var(--ln);background:none;color:#fff;font:inherit;text-align:left;cursor:pointer;transition:background .18s,border-color .18s}
+.s5 .ce:hover{background:#ffffff14;border-color:#ffffff80}
+.s5 .ce img{display:block;width:100%;height:auto}
+.s5 .ce b{display:block;line-height:1.35;text-wrap:balance}
+.s5 .ce u{display:inline-block;margin-top:4px;font-size:15px;color:var(--mut);text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:4px}
+.s5 .cd{border:0;padding:0;width:min(1120px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);background:#fff;color:var(--ink)}
+.s5 .cd::backdrop{background:rgb(20 17 16/.82)}
+.s5 .cd :focus-visible{outline-color:var(--ink)}
+.s5 .ci{padding:clamp(18px,2.600vw,32px)}
+.s5 .ch{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.s5 .ch img{width:60px;height:auto;flex:none}
+.s5 .ch h3{flex:1;margin:0;font:700 clamp(20px,2.200vw,28px)/1.25 var(--d);letter-spacing:-.02em}
+.s5 .ch button{flex:none;align-self:flex-start;width:44px;height:44px;display:grid;place-items:center;border:1.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.s5 .ch button:hover{background:var(--ink);color:#fff}
+.s5 .cg{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.s5 .cg article{display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:12px;align-items:start;border-top:2px solid var(--ink);padding-top:12px}
+.s5 .cg h4{margin:0;font:600 18px/1.35 var(--d)}
+.s5 .cg p{color:#5f5853;font-size:15px;margin-top:2px}
+.s5 .cg article>img{display:block;width:100%;height:auto;border:1px solid #ded6cb}
+.s5 .cg a{justify-self:start;min-height:44px;display:inline-flex;align-items:center;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:5px}
+.s5 .sd{grid-area:sd;padding:26px 40px 30px var(--x);display:flex;flex-direction:column}
+.s5 .sh{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.s5 .sh p{flex:1;font-weight:700;color:var(--mut)}
+.s5 .ct{font-variant-numeric:tabular-nums;color:var(--mut);margin-right:8px;white-space:nowrap}
+.s5 .sh button{flex:none;width:44px;height:44px;display:grid;place-items:center;border:1.5px solid #ffffff70;background:none;color:#fff;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.s5 .sh button:hover{background:#fff;color:var(--ink);border-color:#fff}
+.s5 .tk{margin-left:-3px;display:flex;flex:1;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.s5 .tk::-webkit-scrollbar{display:none}
+.s5 .sl{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:0 12px 0 3px}
+.s5 .sl figure{height:100%;display:flex;flex-direction:column;justify-content:flex-start;gap:24px}
+.s5 blockquote{font-size:18px;line-height:1.55;text-wrap:pretty}
+.s5 figcaption{display:flex;gap:14px;align-items:center;line-height:1.4;color:var(--mut);font-size:15px}
+.s5 figcaption b{color:#fff;font-size:16px}
+.s5 figcaption img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+@media(min-width:1280px){
+.s5 blockquote{font-size:20px}
+}
+@media(max-width:1100px) and (min-width:901px){
+.s5 .seal{width:88px;right:-24px;top:16px}
+.s5 .sd{padding-right:28px}
+.s5 blockquote{font-size:17px}
+.s5 .btn{font-size:16px;padding-inline:18px}
+}
+@media(max-width:900px){
+.s5 .seal{width:min(17.500vw,104px);right:12px;top:10px}
+.s5 .ce{max-width:none}
+.s5 .cg{grid-template-columns:1fr}
+.s5 .cg article{display:block}
+.s5 .cg article>img{margin-top:12px}
+.s5 .ch img{width:46px}
+.s5 .ch{gap:12px}
+.s5 .br{grid-template-columns:1fr;grid-template-areas:"ph" "tx" "sd";grid-template-rows:none}
+.s5 .tx{padding:36px 20px 44px}
+.s5 h2{font-size:clamp(28px,7.400vw,40px)}
+.s5 .lead{font-size:17px}
+.s5 .btn{align-self:stretch;font-size:16px}
+.s5 .sd{padding:24px 20px 40px}
+.s5 blockquote{font-size:17px}
+}
+/* ===== 6. faq ===== */
+.s6{--field:#8c837c;--err:#b3261e;--or-h:#ff7650;--or-t:#B8370F;--paper:#FAF7F3;--sand:#EFE8DD;--ink:#141110;--soft:#5f5853;--or:#FF5F36;--ye:#FFC200;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+.s6 *{box-sizing:border-box;min-width:0}
+.s6{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.s6 h2,.s6 p{margin:0}
+.s6 button{font:inherit;color:inherit;cursor:pointer}
+.s6 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.s6 .faq{padding:88px var(--x) 72px}
+.s6 .q{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:72px}
+.s6 h2{font:700 clamp(32px,3.35vw,48px)/1.16 var(--d);letter-spacing:-.03em;text-wrap:balance}
+.s6 .ask{font-size:18px;color:var(--soft);margin-top:16px}
+.s6 .ask a{display:inline-flex;align-items:center;min-height:44px}
+.s6 .q a{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:4px}
+.s6 .q a:hover{color:var(--or-t)}
+.s6 details{border-top:1px solid #cfc5b8}
+.s6 details:first-child{border-top:2px solid var(--ink)}
+.s6 details:last-child{border-bottom:1px solid #cfc5b8}
+.s6 summary{display:flex;align-items:center;gap:24px;padding:22px 0;min-height:44px;cursor:pointer;list-style:none;font:600 20px/1.4 var(--d);letter-spacing:-.01em}
+.s6 summary::-webkit-details-marker{display:none}
+.s6 summary>span:first-child{flex:1}
+.s6 .nw{white-space:nowrap}
+.s6 .pm{flex:none;width:32px;height:32px;position:relative;background:#ffe2d8;transition:background .15s}
+.s6 summary:hover .pm{background:var(--or)}
+.s6 .pm::before,.s6 .pm::after{content:"";position:absolute;left:9px;top:15px;width:14px;height:2px;background:var(--ink);transition:transform .2s}
+.s6 .pm::after{transform:rotate(90deg)}
+.s6 details[open] .pm::after{transform:none}
+.s6 details p{font-size:18px;line-height:1.55;color:var(--soft);padding:0 56px 26px 0;text-wrap:pretty}
+.s6 .get{background:#fff;border-top:2px solid var(--ink);margin-top:64px;padding:28px 32px 22px}
+.s6 .get form{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;align-items:start}
+.s6 h3{margin:0;font:700 23px/1.25 var(--d);letter-spacing:-.02em;text-wrap:balance}
+.s6 h3:focus{outline:0}
+.s6 .gt p{color:var(--soft);margin-top:6px;overflow-wrap:anywhere}
+.s6 .gf{display:grid;grid-template-columns:1fr 1fr auto;gap:12px 14px;align-items:start}
+.s6 .wide{grid-column:1/-1;min-height:44px;display:flex;flex-direction:column;justify-content:center}
+.s6 .get .btn{min-height:50px;margin-top:29px;font-size:16px;white-space:nowrap}
+.s6 .get .lui{margin:0;align-self:flex-start}
+.s6 .fi label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.s6 .fi input:not([type=checkbox]),.s6 .fi select{width:100%;height:50px;border:1px solid var(--field);border-radius:0;background-color:#fff;color:var(--ink);font:16px Mulish,Arial,sans-serif;padding:0 14px;transition:border-color .15s,box-shadow .15s}
+.s6 .fi select{appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23141110' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 14px center}
+.s6 .fi input::placeholder{color:#716862;opacity:1}
+.s6 .fi input:not([type=checkbox]):hover,.s6 .fi select:hover{border-color:var(--ink)}
+.s6 .fi input:not([type=checkbox]):focus,.s6 .fi select:focus{outline:0;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.s6 [aria-invalid=true]:not([type=checkbox]){border-color:var(--err)!important}
+.s6 .fi label.ok{display:flex;gap:11px;font-weight:400;margin:0;cursor:pointer;line-height:1.4}
+.s6 .ok input{appearance:none;flex:none;width:20px;height:20px;margin:1px 0 0;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+.s6 .ok input:checked{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M3.5 8.8l3.4 3.4 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E")}
+.s6 .er{color:var(--err);font-size:14px;font-weight:600;margin-top:5px}
+.s6 .btn{min-height:56px;border:0;border-radius:0;background:var(--or);color:var(--ink);font:700 17px var(--d);cursor:pointer;padding:12px 20px;transition:background .15s,transform .15s}
+.s6 .btn:hover{background:var(--or-h);transform:translateY(-1px)}
+.s6 .btn:active{transform:translateY(1px)}
+.s6 .lui{justify-self:start;min-height:44px;background:none;border:0;padding:0;font:600 15px Mulish,Arial,sans-serif;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:4px;text-decoration-thickness:2px;margin-top:-6px}
+.s6 .lui:hover{color:var(--or-t)}
+.s6 [hidden]{display:none!important}
+.s6 .sw{animation:sl .3s ease-out both}
+@keyframes sl{from{opacity:0;transform:translateX(24px)}}
+@media(max-width:1180px){
+.s6 .get form{grid-template-columns:1fr;gap:18px}
+}
+.s6 .ft{display:flex;align-items:center;gap:8px 32px;padding:20px var(--x);border-top:1px solid #ded6cb;font-size:15px;color:var(--soft)}
+.s6 .ft span{flex:1}
+.s6 .ft a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-underline-offset:4px;text-decoration-color:#8c837c}
+.s6 .ft a:hover{text-decoration-color:var(--or)}
+.s6 .dm{position:fixed;left:50%;bottom:24px;translate:-50% 0;z-index:9;width:max-content;max-width:calc(100vw - 32px);background:var(--ink);color:#fff;padding:14px 20px;font-weight:600}
+@media(max-width:900px){
+.s6{--x:20px}
+.s6 .faq{padding:56px 20px 48px}
+.s6 .q{grid-template-columns:1fr;gap:28px}
+.s6 h2{font-size:clamp(28px,7.600vw,40px)}
+.s6 .ask{font-size:17px;margin-top:8px}
+.s6 summary{font-size:18px;gap:16px;padding:18px 0}
+.s6 details p{font-size:17px;padding-right:0}
+.s6 .get{margin-top:44px;padding:24px 20px 18px}
+.s6 .ft{flex-wrap:wrap}
+.s6 .ft span{flex:1 0 100%}
+}
+@media(max-width:700px){
+.s6 .gf{grid-template-columns:1fr;gap:14px}
+.s6 .gf .fi.wide{order:1}
+.s6 .gf .btn{order:2;margin-top:0!important;width:100%;white-space:normal}
+.s6 .gf div.wide:not(.fi){order:3}
+}
+@media(prefers-reduced-motion:reduce){
+.s6 .sw{animation:none}
+.s6 .pm::after{transition:none}
+}
+</style>
+</head>
+<body>
+<!-- 1. hero -->
+<div class="s1">
+<div class="page">
+<header class="hd"><img src="img/tnl.svg" alt="The New Leaders"><a class="jump" href="#form" id="jump">Tải miễn phí <svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 1v11M1.5 7.8L6 12.3l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></header>
+<div class="hero">
+<div class="stage"><div class="book" role="img" aria-label="Bìa sách EQ Handbook, cẩm nang thực chiến của The New Leaders"><div class="bong"></div><div class="b3" aria-hidden="true"><div class="back"><img src="img/tnl.svg" alt="" draggable="false"></div><div class="gay"><span>EQ HANDBOOK</span></div><div class="tren"></div><div class="duoi"></div><div class="edge"></div><div class="cuoi"><b>Muốn đọc trọn bộ?</b><i>Điền họ tên và email để nhận file PDF.</i><span class="tai">Tải miễn phí</span></div><div class="la"><div class="mt" style="background:#fefaf4"><img src="img/pages/dan-dat-thay-doi.webp" alt="" draggable="false" fetchpriority="low"></div><div class="mt sau"><img src="img/pages/thay-doi-hanh-vi.webp" alt="" draggable="false" fetchpriority="low"></div></div><div class="bia"><div class="mt sau" style="background:#efeeee"><img src="img/pages/micro-manage.webp" alt="" draggable="false" fetchpriority="low"></div><div class="front"><img src="img/tnl.svg" alt=""><svg class="wave" viewBox="0 0 370 120"><path pathLength="1" d="M0 74H88L104 52L122 98L146 12L172 112L194 48L210 84L224 74H370"/></svg><span class="lbl">CẨM NANG THỰC CHIẾN</span><span class="ttl">EQ<br>HAND<br>BOOK</span></div></div></div></div><button type="button" class="lat">Xem 3 trang mẫu</button><p class="nghe" aria-live="polite"></p></div>
+<div class="tx">
+<p class="eb in" style="--i:0">TÀI LIỆU MIỄN PHÍ · THE NEW LEADERS</p>
+<h1 class="in" style="--i:1">Cẩm nang EQ thực chiến cho nhà quản lý bận rộn</h1>
+<p class="lead in" style="--i:2">Hiểu nhanh cảm xúc đội ngũ, giữ bình tĩnh dưới áp lực và gỡ rối những cuộc trò chuyện khó — tóm gọn để mở ra dùng ngay trước giờ họp.</p>
+<ul class="ben in" style="--i:3">
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1.5 10S4.5 4.5 10 4.5 18.500 10 18.500 10 15.500 15.500 10 15.500 1.500 10 1.500 10Z"/><circle cx="10" cy="10" r="2.400"/></svg>Nhìn rõ điểm mù giữa cách bạn nghĩ mình đang dẫn dắt và cách đội ngũ trải nghiệm.</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M8 7v6M12 7v6"/></svg>Giữ nhịp phản hồi bình tĩnh thay vì phản xạ vội khi deadline và thay đổi dồn ép.</li>
+<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3.500H18V14H9L5 17.500V14H2Z"/><path d="M6 7.300H14M6 10.300H11"/></svg>Có sẵn khung câu hỏi góp ý để nhân sự nhận trách nhiệm thay vì phòng thủ.</li>
+</ul>
+<div class="fw in" id="form" style="--i:4">
+<form id="b1" novalidate>
+<div class="two"><div class="fi"><label for="ten">Họ và tên *</label><input id="ten" type="text" autocomplete="name"><p class="er" id="ten-e" hidden></p></div>
+<div class="fi"><label for="email">Email *</label><input id="email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="email-e" hidden></p></div></div>
+<div class="fi"><label class="ok"><input id="ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="ok-e" hidden></p></div>
+<button class="btn">Tải EQ Handbook miễn phí</button>
+<p class="sm">Nhận ngay file PDF qua email &amp; mở đọc trực tiếp sau khi đăng ký.</p>
+</form>
+<form id="b2" novalidate hidden>
+<div><h2 id="h2" tabindex="-1">Còn 1 bước để nhận sách</h2><p class="sm" id="who"></p></div>
+<div class="two"><div class="fi"><label for="sdt">Số điện thoại *</label><input id="sdt" type="tel" inputmode="tel" autocomplete="tel"><p class="er" id="sdt-e" hidden></p></div>
+<div class="fi"><label for="cv">Chức vụ *</label><select id="cv" autocomplete="organization-title"><option value="">Chọn một</option><option>Quản lý trực tiếp / Senior Manager</option><option>HR Director / L&amp;D Manager</option><option>CEO / Founder / C-level</option><option>Khác</option></select><p class="er" id="cv-e" hidden></p></div></div>
+<button class="btn">Nhận file PDF ngay</button>
+<button type="button" class="lui" id="lui">Sửa họ tên, email</button>
+</form>
+</div></div>
+</div></div>
+</div>
+<!-- 2. trust -->
+<div class="s2">
+<section class="trust" aria-label="The New Leaders qua các con số">
+<dl class="nums">
+<div><dt>doanh nghiệp đã đồng hành</dt><dd>100+</dd></div>
+<div><dt>quản lý đã học cùng The New Leaders</dt><dd>5.000+</dd></div>
+<div><dt>điểm trung bình các kỳ đào tạo</dt><dd>4,9/5</dd></div>
+</dl>
+<div class="strip" id="strip"><div class="track"><div class="row"><ul class="set"><li><img src="img/logos/vietcombank.png" alt="Vietcombank" width="106" height="36" style="--h:36"></li><li><img src="img/logos/vietinbank.png" alt="VietinBank" width="102" height="36" style="--h:36"></li><li><img src="img/logos/techcombank.png" alt="Techcombank" width="88" height="40" style="--h:40"></li><li><img src="img/logos/sanofi.png" alt="Sanofi" width="102" height="27" style="--h:27"></li><li><img src="img/logos/heineken.png" alt="Heineken" width="175" height="25" style="--h:25"></li><li><img src="img/logos/boehringer.png" alt="Boehringer Ingelheim" width="123" height="37" style="--h:37"></li><li><img src="img/logos/mufg.png" alt="MUFG" width="123" height="29" style="--h:29"></li><li><img src="img/logos/deheus.png" alt="De Heus" width="48" height="44" style="--h:44"></li><li><img src="img/logos/marriott.png" alt="JW Marriott" width="104" height="42" style="--h:42"></li><li><img src="img/logos/rmit.png" alt="RMIT University" width="109" height="38" style="--h:38"></li></ul><ul class="set" aria-hidden=true><li><img src="img/logos/vietcombank.png" alt="" width="106" height="36" style="--h:36"></li><li><img src="img/logos/vietinbank.png" alt="" width="102" height="36" style="--h:36"></li><li><img src="img/logos/techcombank.png" alt="" width="88" height="40" style="--h:40"></li><li><img src="img/logos/sanofi.png" alt="" width="102" height="27" style="--h:27"></li><li><img src="img/logos/heineken.png" alt="" width="175" height="25" style="--h:25"></li><li><img src="img/logos/boehringer.png" alt="" width="123" height="37" style="--h:37"></li><li><img src="img/logos/mufg.png" alt="" width="123" height="29" style="--h:29"></li><li><img src="img/logos/deheus.png" alt="" width="48" height="44" style="--h:44"></li><li><img src="img/logos/marriott.png" alt="" width="104" height="42" style="--h:42"></li><li><img src="img/logos/rmit.png" alt="" width="109" height="38" style="--h:38"></li></ul></div></div>
+<button class="pz" id="pz" aria-label="Dừng dải logo"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path class="pa" d="M2 1h3.500v12H2zM8.500 1H12v12H8.500z"/><path class="pl" d="M3 1l9.500 6L3 13z"/></svg></button></div>
+</section>
+</div>
+<!-- 3. usecase -->
+<div class="s3">
+<section class="use" id="dung-khi-nao" aria-labelledby="uh">
+<div class="top"><h2 id="uh">Một cuốn cẩm nang,<br>3&nbsp;tình huống dùng ngay</h2><a class="up" href="#form">Tải miễn phí về dùng ngay <svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 13V2M1.5 6.200L6 1.700l4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+<table>
+<colgroup><col class="c1"><col class="c2"><col></colgroup>
+<thead><tr><th scope="col">Ai tải</th><th scope="col">Sử dụng khi nào?</th><th scope="col"><span class="sr">Nội dung trong sách</span></th></tr></thead>
+<tbody>
+<tr><th scope="row"><h3>C-Level <span>CEO / Founder</span></h3></th>
+<td><span class="lb">Sử dụng khi nào?</span><p>Khi họp xong ai cũng gật đầu nhưng không ai nói thật, hoặc đội ngũ mệt mỏi giữa lúc siết nguồn lực &amp; chuyển đổi AI.</p></td>
+<td><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M42 16H68V42H42Z" fill="#FF5F36" stroke="none"/><path d="M16 16H68V68H16ZM42 16V68M16 42H68"/><path d="M46.500 29S49.500 24 55 24 63.500 29 63.500 29 60.500 34 55 34 46.500 29 46.500 29Z"/><circle cx="55" cy="29" r="1.500" fill="#141110"/></svg><p>Cách soi nhanh điểm mù giao tiếp và tải nhận thức ngầm của đội ngũ.</p></div></td></tr>
+<tr><th scope="row"><h3>Quản lý phòng Nhân sự <span>HR Director, L&amp;D Manager</span></h3></th>
+<td><span class="lb">Sử dụng khi nào?</span><p>Khi cần một tài liệu nền thống nhất ngôn ngữ EQ cho tầng quản lý cấp trung, nhất là mùa đánh giá cuối năm.</p></td>
+<td><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M43 17H69V28H43Z" fill="#FF5F36" stroke="none"/><path d="M15 17H69V67H15ZM42 17V67M15 28H69"/><path d="M21 38H35M21 47H32M21 56H35M49 38H63M49 47H60M49 56H63"/></svg><p>Bộ sơ đồ &amp; bảng đối chiếu dễ trích dùng chung trong buổi 1:1 và thảo luận nội bộ.</p></div></td></tr>
+<tr><th scope="row"><h3>Quản lý cấp cao <span>Senior Manager</span></h3></th>
+<td><span class="lb">Sử dụng khi nào?</span><p>Trước buổi họp 1:1, lúc góp ý dễ làm nhân sự phòng thủ, hoặc khi mình hay phản ứng vội vì áp lực.</p></td>
+<td><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M14 17H54V39H29L21 47V39H14Z"/><path d="M21 25H47M21 31H38"/><path d="M70 37V59H63L55 67V59H36V47" stroke="#FF5F36" stroke-width="3"/><path d="M44 51H62" stroke="#FF5F36" stroke-width="3"/></svg><p>Khung phản hồi theo hành vi và câu hỏi mở giúp người nghe muốn thay đổi.</p></div></td></tr>
+</tbody></table>
+</section>
+</div>
+<!-- 4. peek -->
+<div class="s4">
+<section class="peek" aria-labelledby="ph">
+<h2 id="ph">Có gì bên trong EQ Handbook?</h2>
+<p class="lead">Trình bày gọn bằng sơ đồ, bảng đối chiếu và checklist — lưu lại tra cứu bất cứ lúc nào.</p>
+<div class="m"><div class="book" role="img" aria-label="Bìa sách EQ Handbook, cẩm nang thực chiến của The New Leaders"><div class="b3" aria-hidden="true"><div class="back"></div><div class="edge"></div><div class="front"><img loading="lazy" src="img/tnl.svg" alt=""><svg class="wave" viewBox="0 0 370 120"><path pathLength="1" d="M0 74H88L104 52L122 98L146 12L172 112L194 48L210 84L224 74H370"/></svg><span class="lbl">CẨM NANG THỰC CHIẾN</span><span class="ttl">EQ<br>HAND<br>BOOK</span></div></div></div><ul class="fan"><li><button class="pg" data-i="0" aria-label="Phóng to trang: Nhận ra mình có đang micro-manage"><img loading="lazy" src="img/pages/micro-manage.webp" alt="Trang “Sếp có đang micro-manage team?”: 6 dấu hiệu nhận biết, từ liên tục yêu cầu cập nhật đến ám ảnh với tiểu tiết" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Nhận ra mình có đang micro-manage</p></li><li><button class="pg" data-i="1" aria-label="Phóng to trang: Dẫn dắt đội ngũ qua thay đổi"><img loading="lazy" src="img/pages/dan-dat-thay-doi.webp" alt="Trang “3 mô hình dẫn dắt thay đổi”: 8 bước của Kotter, khung 7S của McKinsey và mô hình chuyển đổi của Bridges" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Dẫn dắt đội ngũ qua thay đổi</p></li><li><button class="pg" data-i="2" aria-label="Phóng to trang: Hiểu điều gì khiến đội ngũ đổi hành vi"><img loading="lazy" src="img/pages/thay-doi-hanh-vi.webp" alt="Trang “5 lý thuyết khoa học giúp lãnh đạo thay đổi hành vi đội ngũ”: EAST, thuyết triển vọng, nghịch lý lựa chọn, mô hình Fogg, hiệu ứng sở hữu" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Hiểu điều gì khiến đội ngũ đổi hành vi</p></li></ul></div>
+<div class="get" id="nhan-sach">
+<form id="q1" novalidate>
+<div class="gt"><h3>Nhận trọn cuốn EQ Handbook</h3><p>Miễn phí, gửi thẳng vào email của bạn.</p></div>
+<div class="gf"><div class="fi"><label for="p-ten">Họ và tên *</label><input id="p-ten" type="text" autocomplete="name"><p class="er" id="p-ten-e" hidden></p></div><div class="fi"><label for="p-email">Email *</label><input id="p-email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="p-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
+<div class="fi wide"><label class="ok"><input id="p-ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="p-ok-e" hidden></p></div></div>
+</form>
+<form id="q2" novalidate hidden>
+<div class="gt"><h3 id="q2h" tabindex="-1">Còn 1 bước để nhận sách</h3><p id="p-who"></p></div>
+<div class="gf"><div class="fi"><label for="p-sdt">Số điện thoại *</label><input id="p-sdt" type="tel" inputmode="tel" autocomplete="tel"><p class="er" id="p-sdt-e" hidden></p></div><div class="fi"><label for="p-cv">Chức vụ *</label><select id="p-cv" autocomplete="organization-title"><option value="">Chọn một</option><option>Quản lý trực tiếp / Senior Manager</option><option>HR Director / L&amp;D Manager</option><option>CEO / Founder / C-level</option><option>Khác</option></select><p class="er" id="p-cv-e" hidden></p></div><button class="btn">Nhận file PDF ngay</button>
+<div class="wide"><button type="button" class="lui" id="p-lui">Sửa họ tên, email</button></div></div>
+</form></div>
+</section>
+<dialog id="zoom" aria-labelledby="zc"><div class="dh"><p id="zc"></p><button id="zp" aria-label="Trang trước"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11.500 3L5.500 9l6 6"/></svg></button><button id="zn" aria-label="Trang sau"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.500 3l6 6-6 6"/></svg></button><button id="zx" aria-label="Đóng"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.500 3.500l11 11M14.500 3.500l-11 11"/></svg></button></div><div class="dv" id="zv" tabindex="0"><img id="zi" alt=""></div></dialog>
+</div>
+<!-- 5. bridge -->
+<div class="s5">
+<section class="br" aria-labelledby="bh">
+<div class="ph"><img loading="lazy" src="img/ca-lop.webp" alt="Cả lớp học cùng chị Ngân Trần cầm chứng nhận hoàn thành, chụp tại The New Leaders" width="1720" height="955"><button type="button" class="seal" data-cert aria-haspopup="dialog" aria-label="ICF Continuing Coach Education, 13 giờ CCE. Xem chứng nhận mẫu"><img loading="lazy" src="img/icf-cce.png" alt="" width="120" height="118"></button></div>
+<div class="tx">
+<p class="eb">BƯỚC TIẾP THEO · LỚP ĐÀO TẠO TRỰC TIẾP</p>
+<h2 id="bh">Đã có khung EQ trên giấy. Cần 2&nbsp;ngày luyện trên tình huống thật?</h2>
+<p class="lead">Đọc hiểu giúp bạn gọi tên vấn đề; để giữ bình tĩnh và phản hồi đúng ngay lúc cuộc họp căng thẳng, bạn cần thực hành có người chỉnh trực tiếp.</p>
+<div class="date"><b>16–17/1/2027</b><span>Thứ Bảy và Chủ Nhật, tại TP.HCM</span></div>
+<ul class="fx"><li><span><b>80%</b> thời lượng là thực hành</span></li><li><span>Giảng viên <b>Ngân Trần</b></span></li></ul>
+<button type="button" class="ce" data-cert aria-haspopup="dialog"><img loading="lazy" src="cert/icf-cce-mau.webp" alt="" width="1600" height="1131"><span><b>Nhận chứng nhận 13&nbsp;giờ&nbsp;CCE do ICF công nhận</b><u>Xem chứng nhận mẫu</u></span></button>
+<a class="btn" href="https://thenewleaders.asia/vi/courses/leading-with-impact?utm_source=eq_handbook_lp&amp;utm_medium=web&amp;utm_campaign=lwi_2027&amp;utm_content=bottom_course_bridge" target="_blank" rel="noopener"><span>Xem chương trình Leading with Impact</span> <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg></a>
+</div>
+<div class="sd" role="group" aria-roledescription="carousel" aria-label="Lời học viên">
+<div class="sh"><p>Lãnh đạo đã học cùng The New Leaders nói gì</p><span class="ct" id="ct" aria-live="polite">1/6</span><button id="pv" aria-label="Lời trước"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11.500 3L5.500 9l6 6"/></svg></button><button id="nx" aria-label="Lời tiếp theo"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.500 3l6 6-6 6"/></svg></button></div>
+<ul class="tk" id="tk" tabindex="0" aria-label="Danh sách lời học viên, vuốt hoặc dùng phím mũi tên"><li class="sl" aria-label="1 trên 6"><figure><blockquote>“Ngân đã thực sự giúp tôi trở thành một nhà lãnh đạo tốt hơn. Cô ấy biết lắng nghe và dựa trên kiến thức cũng như kinh nghiệm phong phú của bản thân để đưa ra những lời khuyên sâu sắc và thiết thực. Ngân đã giúp tôi có được góc nhìn mới và tiếp tục thăng tiến trong sự nghiệp.”</blockquote><figcaption><img loading="lazy" src="img/av/barry.jpg" alt="" width="56" height="56"><span><b>Barry Weisblatt</b><br>Giám đốc Nghiên cứu, VNDIRECT</span></figcaption></figure></li><li class="sl" aria-label="2 trên 6"><figure><blockquote>“Trí tuệ cảm xúc (EQ) đóng vai trò then chốt đối với thành công của doanh nghiệp ngày nay, bất kể quy mô. Workshop của The New Leaders đã thúc đẩy EQ và kỹ năng lãnh đạo trong số các nhà quản lý và lãnh đạo, thúc đẩy khả năng lãnh đạo mạnh mẽ và cạnh tranh trong tổ chức của chúng tôi.”</blockquote><figcaption><img loading="lazy" src="img/av/hoai.jpg" alt="" width="56" height="56"><span><b>Phạm Thị Hoài</b><br>HR Director, T.A Việt Nam</span></figcaption></figure></li><li class="sl" aria-label="3 trên 6"><figure><blockquote>“Khoá học của The New Leaders giúp tôi tìm ra giá trị cốt lõi của mình và có thêm nhiều mối quan hệ ý nghĩa. Chính phương pháp huấn luyện đi vào bản chất cá nhân đã giúp tôi rất nhiều trong việc xây dựng thương hiệu cá nhân và trở nên hiệu quả hơn trong vai trò một người lãnh đạo.”</blockquote><figcaption><img loading="lazy" src="img/av/quang.jpg" alt="" width="56" height="56"><span><b>Hồ Minh Quang</b><br>Vice President, Pudong Prime International</span></figcaption></figure></li><li class="sl" aria-label="4 trên 6"><figure><blockquote>“Các nhà lãnh đạo được hưởng lợi rất nhiều từ việc hiểu biết về quản lý cảm xúc, vì việc làm chủ cảm xúc của chính mình và lắng nghe hiệu quả có thể giúp hành trình cuộc sống trở nên dễ dàng hơn đáng kể.”</blockquote><figcaption><img loading="lazy" src="img/av/dung-nguyen.jpg" alt="" width="56" height="56"><span><b>Nguyễn Đức Dũng</b><br>Giám đốc Kinh doanh, Boehringer Ingelheim Việt Nam</span></figcaption></figure></li><li class="sl" aria-label="5 trên 6"><figure><blockquote>“Khóa học của The New Leaders mang lại giá trị to lớn vì các nhà lãnh đạo ở vị trí cao hơn phải đối mặt với những yêu cầu ngày càng tăng về kỹ năng trí tuệ cảm xúc. Nhận thức rõ điều này là yếu tố thiết yếu để đạt được hiệu suất tối ưu.”</blockquote><figcaption><img loading="lazy" src="img/av/hoang-dung.jpg" alt="" width="56" height="56"><span><b>Hoàng Việt Dũng</b><br>Giám đốc, Grant Thornton Việt Nam</span></figcaption></figure></li><li class="sl" aria-label="6 trên 6"><figure><blockquote>“Điều tạo nên sự khác biệt giữa Quản lý và Nhà lãnh đạo thành công không phải là năng lực chuyên môn của họ mà là khả năng kết nối với mọi người. Hiển nhiên là các CEO thường có tư duy chiến lược và kỹ năng tài chính rất tốt. Nhưng chính kỹ năng EQ sắc bén của họ mới là yếu tố thúc đẩy đội ngũ của họ.”</blockquote><figcaption><img loading="lazy" src="img/av/peter.jpg" alt="" width="56" height="56"><span><b>Peter Mayer</b><br>Cựu CEO Sofitel Legend Metropole Hanoi, MBA Harvard</span></figcaption></figure></li></ul>
+</div>
+</section>
+<dialog class="cd" id="cd" aria-labelledby="cdh"><div class="ci"><div class="ch"><img loading="lazy" src="img/icf-cce.png" alt="" width="60" height="59"><h3 id="cdh">Chứng nhận ICF của lớp Leading with Impact</h3><button id="cx" aria-label="Đóng"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.500 3.500l11 11M14.500 3.500l-11 11"/></svg></button></div><div class="cg"><article><div><h4>Chứng nhận mẫu học viên nhận sau lớp</h4><p>8 giờ Core Competencies · 5 giờ Resource Development</p></div><img src="cert/icf-cce-mau.webp" alt="Chứng nhận hoàn thành mẫu, ghi tên học viên, tên lớp và số giờ CCE, có chữ ký chị Trần Thanh Ngân" width="1600" height="1131" loading="lazy"><a href="cert/icf-cce-mau.pdf" target="_blank" rel="noopener">Mở bản PDF</a></article><article><div><h4>ICF công nhận The New Leaders</h4><p>Continuing Coach Education (CCE) · 13 giờ · hiệu lực đến 31/08/2027</p></div><img src="cert/tnl-chung-nhan-mau.webp" alt="Chứng nhận ICF Coaching Education công nhận The New Leaders là đơn vị đào tạo CCE, 13 giờ" width="1379" height="1077" loading="lazy"><a href="cert/tnl-chung-nhan-mau.pdf" target="_blank" rel="noopener">Mở bản PDF</a></article></div></div></dialog>
+</div>
+<!-- 6. faq -->
+<div class="s6">
+<section class="faq" aria-labelledby="fh">
+<div class="q"><div><h2 id="fh">Câu hỏi thường gặp</h2><p class="ask">Cần hỏi thêm:<br><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a></p></div>
+<div><details open><summary><span>Cuốn EQ Handbook có miễn phí không?</span><span class="pm" aria-hidden="true"></span></summary><p>Có. Bạn điền họ tên, email, số điện thoại và chức vụ để mở và tải ngay bản PDF.</p></details>
+<details><summary><span>Tôi có thể chia sẻ cho đội quản lý trong công ty không?</span><span class="pm" aria-hidden="true"></span></summary><p>Hoàn toàn được — bạn có thể gửi link trang này để đồng nghiệp tải trực tiếp và dùng chung trong các buổi họp nội bộ.</p></details>
+<details><summary><span>Công ty muốn cử nhóm <span class="nw">3–5 người</span> học Leading with Impact hoặc thiết kế lớp riêng?</span><span class="pm" aria-hidden="true"></span></summary><p>Xem gói nhóm tại <a href="https://thenewleaders.asia/vi/courses/leading-with-impact?utm_source=eq_handbook_lp&amp;utm_medium=web&amp;utm_campaign=lwi_2027&amp;utm_content=faq_course" target="_blank" rel="noopener">trang khóa học</a> hoặc nhắn <a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a> để được tư vấn lịch và xuất hóa đơn doanh nghiệp.</p></details></div></div>
+<div class="get" id="tai-sach">
+<form id="r1" novalidate>
+<div class="gt"><h3>Mang EQ Handbook vào buổi họp tới</h3><p>Miễn phí, gửi thẳng vào email của bạn.</p></div>
+<div class="gf"><div class="fi"><label for="f-ten">Họ và tên *</label><input id="f-ten" type="text" autocomplete="name"><p class="er" id="f-ten-e" hidden></p></div><div class="fi"><label for="f-email">Email *</label><input id="f-email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="f-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
+<div class="fi wide"><label class="ok"><input id="f-ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="f-ok-e" hidden></p></div></div>
+</form>
+<form id="r2" novalidate hidden>
+<div class="gt"><h3 id="r2h" tabindex="-1">Còn 1 bước để nhận sách</h3><p id="f-who"></p></div>
+<div class="gf"><div class="fi"><label for="f-sdt">Số điện thoại *</label><input id="f-sdt" type="tel" inputmode="tel" autocomplete="tel"><p class="er" id="f-sdt-e" hidden></p></div><div class="fi"><label for="f-cv">Chức vụ *</label><select id="f-cv" autocomplete="organization-title"><option value="">Chọn một</option><option>Quản lý trực tiếp / Senior Manager</option><option>HR Director / L&amp;D Manager</option><option>CEO / Founder / C-level</option><option>Khác</option></select><p class="er" id="f-cv-e" hidden></p></div><button class="btn">Nhận file PDF ngay</button>
+<div class="wide"><button type="button" class="lui" id="f-lui">Sửa họ tên, email</button></div></div>
+</form></div>
+</section>
+<footer class="ft"><span>© 2026 The New Leaders</span><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a><a href="#" id="cs">Chính sách bảo mật</a></footer>
+<p class="dm" id="dm" role="status" hidden></p>
+</div>
+<script>
+// 1. hero
+{
+const $=i=>document.getElementById(i);
+const go=n=>{$('b1').hidden=n==2;$('b2').hidden=n==1;$(n==2?'b2':'b1').classList.add('sw')};
+const chk=(i,ok,m)=>{$(i+'-e').textContent=m;$(i+'-e').hidden=ok;$(i).setAttribute('aria-invalid',!ok);$(i).setAttribute('aria-describedby',i+'-e');return [i,ok]};
+const first=(...a)=>{const b=a.find(x=>!x[1]);if(b)$(b[0]).focus();return !b};
+$('b1').onsubmit=e=>{e.preventDefault();if(first(chk('ten',$('ten').value.trim()!='','Điền họ và tên'),chk('email',/^\S+@\S+\.\S+$/.test($('email').value.trim()),'Điền email, ví dụ ten@congty.vn'),chk('ok',$('ok').checked,'Đánh dấu ô này để nhận file'))){$('who').textContent='PDF sẽ gửi về '+$('email').value.trim();go(2);$('h2').focus()}};
+// mock-up: chưa gửi dữ liệu đi đâu, chỉ chuyển sang wireframe màn hình cảm ơn
+$('b2').onsubmit=e=>{e.preventDefault();const n=$('sdt').value.replace(/[^\d+]/g,'');if(first(chk('sdt',/^(0|\+?84)\d{9}$/.test(n),'Điền số di động 10 số'),chk('cv',$('cv').value!='','Chọn chức vụ')))location.href='cam-on.html'};
+$('lui').onclick=()=>{go(1);$('ten').focus()};
+$('jump').onclick=e=>{e.preventDefault();$('form').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});$($('b2').hidden?'ten':'sdt').focus({preventScroll:true})};
+for(const i of ['ten','email','ok','sdt','cv'])$(i).addEventListener('input',()=>{$(i+'-e').hidden=true;$(i).removeAttribute('aria-invalid')});
+}
+/* sách 3D: xoay vào một vòng, lơ lửng nhẹ, nghiêng theo chuột, kéo để xoay; bấm để mở bìa và lật 3 trang mẫu */
+(()=>{
+const stage=document.querySelector('.stage'),$=q=>stage.querySelector(q),book=$('.book'),b3=$('.b3'),bong=$('.bong'),bia=$('.bia'),la=$('.la'),lat=$('.lat'),nghe=$('.nghe');
+const it=matchMedia('(prefers-reduced-motion:reduce)').matches,RY=-24,RX=3,VAO=1700,LAT=1000;
+let t0=0,truoc=0,pha=0,raf=0,mx=0,my=0,cx=0,cy=0,keo=null,xoay=0,dich=0,buoc=0;
+// một chuyển động từ giá trị hiện tại đến đích, có thể trễ
+const tw=()=>({v:0,a:0,b:0,t:-1,tre:0});
+const O=tw(),F=tw();
+const den=(k,b,tre=0)=>{if(k.b===b)return;k.a=k.v;k.b=b;k.t=-1;k.tre=tre};
+const chay=(k,t)=>{if(k.v===k.b)return;if(it){k.v=k.b;return}if(k.t<0)k.t=t+k.tre;const u=Math.max(0,Math.min(1,(t-k.t)/LAT)),e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;k.v=u===1?k.b:k.a+(k.b-k.a)*e};
+const NUT=['Xem 3 trang mẫu','Lật trang tiếp','Đóng sách'],LOI=['Đã đóng sách.','Đang mở trang “Sếp có đang micro-manage team?” và “3 mô hình dẫn dắt thay đổi”.','Đang mở trang “5 lý thuyết khoa học giúp lãnh đạo thay đổi hành vi đội ngũ”.'];
+function toi(n){
+  const cu=buoc;buoc=n;den(F,n===2?1:0);den(O,n?1:0,cu===2&&n===0?220:0);
+  dich=Math.round(dich/360)*360;lat.textContent=NUT[n];nghe.textContent=LOI[n];
+}
+function ve(t){
+  if(!t0)t0=truoc=t;
+  const dt=Math.min(50,t-truoc);truoc=t;
+  const v=it?1:Math.min(1,(t-t0)/VAO),e=1-Math.pow(1-v,4);
+  if(!it&&v===1)pha+=dt/1000;
+  chay(O,t);chay(F,t);
+  const o=O.v,f=F.v,g=1-.75*o,W=book.offsetWidth,T=parseFloat(getComputedStyle(book).getPropertyValue('--t'));
+  const k=1-Math.exp(-dt/140);cx+=(mx-cx)*k;cy+=(my-cy)*k;xoay+=(dich-xoay)*(keo?1:1-Math.exp(-dt/220));
+  const s=Math.sin(pha*1.05),n=Math.sin(pha*1.4);
+  const ry=RY*(1-o)-360*(1-e)+(s*8+cx*18)*g+xoay,rx=RX+o*5+(n*1.5-cy*10)*g,y=n*-7*g;
+  const z=1+(Math.min(1,stage.clientWidth*.9/(2*W))-1)*o;
+  b3.style.transform=`translateY(${y.toFixed(2)}px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) scale(${z.toFixed(4)}) translateX(${(o*W/2).toFixed(2)}px)`;
+  bia.style.transform=`translateZ(${T/2}px) rotateY(${(-180*o).toFixed(2)}deg)`;
+  la.style.transform=`translateZ(${(T/2-1+2*f).toFixed(2)}px) rotateY(${(-180*f).toFixed(2)}deg)`;
+  const c=.25+.75*Math.abs(Math.cos(ry*Math.PI/180));
+  bong.style.transform=`translate(${-10*(1-o)}px,${24+n*4*g}px) scale(${(c+(2*z-c)*o).toFixed(3)},${z.toFixed(3)})`;
+  raf=requestAnimationFrame(ve);
+}
+new IntersectionObserver(([x])=>{cancelAnimationFrame(raf);if(x.isIntersecting){truoc=performance.now();raf=requestAnimationFrame(ve)}}).observe(stage);
+lat.onclick=()=>toi((buoc+1)%3);
+stage.addEventListener('keydown',e=>{if(e.key==='Escape'&&buoc)toi(0)});
+if(!it){stage.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||keo)return;const r=stage.getBoundingClientRect();mx=(e.clientX-r.left)/r.width*2-1;my=(e.clientY-r.top)/r.height*2-1});
+stage.addEventListener('pointerleave',()=>{mx=my=0})}
+book.addEventListener('pointerdown',e=>{if(e.button)return;keo={x:e.clientX,g:xoay,tai:!!e.target.closest('.tai'),d:0};book.setPointerCapture(e.pointerId)});
+book.addEventListener('pointermove',e=>{if(!keo)return;keo.d=e.clientX-keo.x;if(!buoc&&Math.abs(keo.d)>6){book.classList.add('keo');dich=keo.g+keo.d*.55}});
+const tha=()=>{const k=keo;keo=null;book.classList.remove('keo');dich=Math.round(dich/360)*360;return k};
+book.addEventListener('pointercancel',tha);
+book.addEventListener('pointerup',e=>{
+  const k=tha();if(!k)return;
+  const r=stage.getBoundingClientRect(),trai=e.clientX<r.left+r.width/2;
+  if(Math.abs(k.d)>6){if(buoc&&Math.abs(k.d)>36)toi(k.d<0?Math.min(2,buoc+1):buoc-1);return}   // mở rồi thì vuốt để lật
+  if(k.tai&&buoc===2)return document.getElementById('jump').click();
+  toi(!buoc?1:trai?buoc-1:(buoc+1)%3);
+});
+book.addEventListener('dragstart',e=>e.preventDefault());
+})();
+// 2. trust
+{const s=document.getElementById('strip'),b=document.getElementById('pz');b.onclick=()=>b.setAttribute('aria-label',s.classList.toggle('stop')?'Chạy dải logo':'Dừng dải logo')}
+// 3. usecase
+
+// 4. peek
+{const $=i=>document.getElementById(i),B=[...document.querySelectorAll('.pg')],D=$('zoom');let n=0;
+const show=i=>{n=(i+B.length)%B.length;const m=B[n].querySelector('img');$('zi').src=m.src;$('zi').alt=m.alt;$('zc').textContent=B[n].nextElementSibling.textContent;$('zv').scrollTo(0,0)};
+B.forEach((b,i)=>b.onclick=()=>{show(i);D.showModal()});
+$('zp').onclick=()=>show(n-1);$('zn').onclick=()=>show(n+1);$('zx').onclick=()=>D.close();
+D.onclick=e=>{if(e.target===D)D.close()};D.onkeydown=e=>{if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1)};
+D.onclose=()=>B[n].focus();
+const go=k=>{$('q1').hidden=k==2;$('q2').hidden=k==1;$('q'+k).classList.add('sw')};
+const chk=(i,ok,m)=>{$(i+'-e').textContent=m;$(i+'-e').hidden=ok;$(i).setAttribute('aria-invalid',!ok);$(i).setAttribute('aria-describedby',i+'-e');return [i,ok]};
+const first=(...a)=>{const b=a.find(x=>!x[1]);if(b)$(b[0]).focus();return !b};
+$('q1').onsubmit=e=>{e.preventDefault();const m=$('p-email').value.trim();if(first(chk('p-ten',$('p-ten').value.trim()!='','Điền họ và tên'),chk('p-email',/^\S+@\S+\.\S+$/.test(m),'Điền email, ví dụ ten@congty.vn'),chk('p-ok',$('p-ok').checked,'Đánh dấu ô này để nhận file'))){$('p-who').textContent='PDF sẽ gửi về '+m;go(2);$('q2h').focus()}};
+// mock-up: chưa gửi dữ liệu đi đâu
+$('q2').onsubmit=e=>{e.preventDefault();const t=$('p-sdt').value.replace(/[^\d+]/g,'');if(first(chk('p-sdt',/^(0|\+?84)\d{9}$/.test(t),'Điền số di động 10 số'),chk('p-cv',$('p-cv').value!='','Chọn chức vụ')))location.href='cam-on.html'};
+$('p-lui').onclick=()=>{go(1);$('p-ten').focus()};
+for(const i of ['p-ten','p-email','p-ok','p-sdt','p-cv'])$(i).addEventListener('input',()=>{$(i+'-e').hidden=true;$(i).removeAttribute('aria-invalid')});}
+// 5. bridge
+{const $=i=>document.getElementById(i),t=$('tk'),N=t.children.length,calm=matchMedia('(prefers-reduced-motion:reduce)');let n=0;
+const go=i=>{n=(i+N)%N;$('ct').textContent=n+1+'/'+N;t.scrollTo({left:n*t.clientWidth,behavior:calm.matches?'auto':'smooth'})};
+$('pv').onclick=()=>go(n-1);$('nx').onclick=()=>go(n+1);
+t.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();go(n+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(n-1)}};
+let w;t.onscroll=()=>{clearTimeout(w);w=setTimeout(()=>{n=Math.round(t.scrollLeft/t.clientWidth);$('ct').textContent=n+1+'/'+N},120)};
+addEventListener('resize',()=>t.scrollTo({left:n*t.clientWidth}));
+const D=$('cd');document.querySelectorAll('[data-cert]').forEach(b=>b.onclick=()=>D.showModal());$('cx').onclick=()=>D.close();D.onclick=e=>{if(e.target===D)D.close()}}
+// 6. faq
+{const $=i=>document.getElementById(i);
+const go=k=>{$('r1').hidden=k==2;$('r2').hidden=k==1;$('r'+k).classList.add('sw')};
+const chk=(i,ok,m)=>{$(i+'-e').textContent=m;$(i+'-e').hidden=ok;$(i).setAttribute('aria-invalid',!ok);$(i).setAttribute('aria-describedby',i+'-e');return [i,ok]};
+const first=(...a)=>{const b=a.find(x=>!x[1]);if(b)$(b[0]).focus();return !b};
+$('r1').onsubmit=e=>{e.preventDefault();const m=$('f-email').value.trim();if(first(chk('f-ten',$('f-ten').value.trim()!='','Điền họ và tên'),chk('f-email',/^\S+@\S+\.\S+$/.test(m),'Điền email, ví dụ ten@congty.vn'),chk('f-ok',$('f-ok').checked,'Đánh dấu ô này để nhận file'))){$('f-who').textContent='PDF sẽ gửi về '+m;go(2);$('r2h').focus()}};
+// mock-up: chưa gửi dữ liệu đi đâu
+$('r2').onsubmit=e=>{e.preventDefault();const t=$('f-sdt').value.replace(/[^\d+]/g,'');if(first(chk('f-sdt',/^(0|\+?84)\d{9}$/.test(t),'Điền số di động 10 số'),chk('f-cv',$('f-cv').value!='','Chọn chức vụ')))location.href='cam-on.html'};
+$('f-lui').onclick=()=>{go(1);$('f-ten').focus()};
+for(const i of ['f-ten','f-email','f-ok','f-sdt','f-cv'])$(i).addEventListener('input',()=>{$(i+'-e').hidden=true;$(i).removeAttribute('aria-invalid')});
+// demo: chưa có link thật
+let h;$('cs').onclick=e=>{e.preventDefault();$('dm').textContent='Bản demo: chưa có link chính sách bảo mật.';$('dm').hidden=false;clearTimeout(h);h=setTimeout(()=>$('dm').hidden=true,3500)}}
+// chung
+{const $=i=>document.getElementById(i);
+document.querySelectorAll('a[href="#form"]:not(#jump)').forEach(a=>a.onclick=e=>{e.preventDefault();$('jump').click()});
+// điền ở form nào thì hai form còn lại có sẵn
+for(const k of ['ten','email','ok','sdt','cv']){const g=['','p-','f-'].map(p=>$(p+k));g.forEach(a=>a.addEventListener('input',()=>g.forEach(b=>{if(b!==a){b.value=a.value;b.checked=a.checked}})))}}
+</script>
+</body></html>

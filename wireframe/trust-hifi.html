@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQ Handbook · Mock-up dải tin cậy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FAF7F3;--ink:#182033;--soft:#4f586a;--or:#FF5F36;--or-t:#B8370F;--line:#ded6cb;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+dl,dd,ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.trust{background:#fff;border-block:1px solid var(--line);overflow:hidden}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);padding:52px var(--x) 44px}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:12px;padding-left:36px;border-left:1px solid var(--line)}
+.nums div:first-child{padding-left:0;border:0}
+.nums dd{font:700 clamp(52px,5.300vw,76px)/1 var(--d);letter-spacing:-.045em;color:var(--or);font-variant-numeric:lining-nums}
+.nums dt{font-size:18px;line-height:1.4;color:var(--soft);text-wrap:balance}
+/* logo chạy: cùng kiểu trang Leading with Impact */
+.strip{display:flex;align-items:center;border-top:1px solid var(--line);background:var(--paper);padding-right:calc(var(--x) - 12px)}
+.track{flex:1;overflow:hidden;padding:26px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.row{display:flex;width:max-content;animation:mq 45s linear infinite}
+.track:hover .row,.stop .row{animation-play-state:paused}
+.set{display:flex;align-items:center;gap:68px;padding-right:68px;height:44px}
+.set li{flex:none}
+.set img{display:block;height:calc(var(--h)*1px);width:auto;filter:grayscale(1);opacity:.72;transition:filter .25s,opacity .25s}
+.set img:hover{filter:none;opacity:1}
+.pz{flex:none;width:44px;height:44px;margin-left:12px;border:0;background:none;color:var(--soft);cursor:pointer;display:grid;place-items:center;transition:color .15s}
+.pz:hover{color:var(--ink)}.pz .pl{display:none}.stop .pz .pl{display:block}.stop .pz .pa{display:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:900px){:root{--x:20px}
+.nums dt{font-size:16px}.nums div{padding-left:20px}
+.set{gap:44px;padding-right:44px;height:36px}.set img{height:calc(var(--h)*.8px)}.track{padding:20px 0}.strip{padding-right:8px}.pz{margin-left:0}}
+@media(max-width:640px){
+.nums{grid-template-columns:1fr;padding-block:12px}
+.nums div{flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:16px;padding:16px 0;border:0}
+.nums div+div{border-top:1px solid var(--line)}
+.nums dd{font-size:38px;width:128px;flex:none}}
+@media(prefers-reduced-motion:reduce){.row{animation:none;width:auto}.set[aria-hidden]{display:none}.set{flex-wrap:wrap;justify-content:center;height:auto;gap:24px 48px;padding:0 var(--x)}.track{mask-image:none;-webkit-mask-image:none}.pz{display:none}.strip{padding:0}}
+</style>
+</head>
+<body>
+<section class="trust" aria-label="The New Leaders qua các con số">
+<dl class="nums">
+<div><dt>doanh nghiệp đã đồng hành</dt><dd>100+</dd></div>
+<div><dt>quản lý đã học cùng The New Leaders</dt><dd>5.000+</dd></div>
+<div><dt>điểm trung bình các kỳ đào tạo</dt><dd>4,9/5</dd></div>
+</dl>
+<div class="strip" id="strip"><div class="track"><div class="row"><ul class="set"><li><img src="img/logos/vietcombank.png" alt="Vietcombank" width="106" height="36" style="--h:36"></li><li><img src="img/logos/vietinbank.png" alt="VietinBank" width="102" height="36" style="--h:36"></li><li><img src="img/logos/techcombank.png" alt="Techcombank" width="88" height="40" style="--h:40"></li><li><img src="img/logos/sanofi.png" alt="Sanofi" width="102" height="27" style="--h:27"></li><li><img src="img/logos/heineken.png" alt="Heineken" width="175" height="25" style="--h:25"></li><li><img src="img/logos/boehringer.png" alt="Boehringer Ingelheim" width="123" height="37" style="--h:37"></li><li><img src="img/logos/mufg.png" alt="MUFG" width="123" height="29" style="--h:29"></li><li><img src="img/logos/deheus.png" alt="De Heus" width="48" height="44" style="--h:44"></li><li><img src="img/logos/marriott.png" alt="JW Marriott" width="104" height="42" style="--h:42"></li><li><img src="img/logos/rmit.png" alt="RMIT University" width="109" height="38" style="--h:38"></li></ul><ul class="set" aria-hidden=true><li><img src="img/logos/vietcombank.png" alt="" width="106" height="36" style="--h:36"></li><li><img src="img/logos/vietinbank.png" alt="" width="102" height="36" style="--h:36"></li><li><img src="img/logos/techcombank.png" alt="" width="88" height="40" style="--h:40"></li><li><img src="img/logos/sanofi.png" alt="" width="102" height="27" style="--h:27"></li><li><img src="img/logos/heineken.png" alt="" width="175" height="25" style="--h:25"></li><li><img src="img/logos/boehringer.png" alt="" width="123" height="37" style="--h:37"></li><li><img src="img/logos/mufg.png" alt="" width="123" height="29" style="--h:29"></li><li><img src="img/logos/deheus.png" alt="" width="48" height="44" style="--h:44"></li><li><img src="img/logos/marriott.png" alt="" width="104" height="42" style="--h:42"></li><li><img src="img/logos/rmit.png" alt="" width="109" height="38" style="--h:38"></li></ul></div></div>
+<button class="pz" id="pz" aria-label="Dừng dải logo"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path class="pa" d="M2 1h3.500v12H2zM8.500 1H12v12H8.500z"/><path class="pl" d="M3 1l9.500 6L3 13z"/></svg></button></div>
+</section>
+<script>{const s=document.getElementById('strip'),b=document.getElementById('pz');b.onclick=()=>b.setAttribute('aria-label',s.classList.toggle('stop')?'Chạy dải logo':'Dừng dải logo')}</script>
+</body></html>

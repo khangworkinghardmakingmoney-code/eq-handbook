@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQ Handbook · Mock-up xem trước ruột sách</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--field:#858a94;--err:#b3261e;--or-h:#ff7650;--or-t:#B8370F;--paper:#FAF7F3;--sand:#EFE8DD;--ink:#182033;--soft:#4f586a;--or:#FF5F36;--ye:#FFC200;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:var(--sand);-webkit-font-smoothing:antialiased}
+h2,p,ul{margin:0;padding:0;list-style:none}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.peek{background:var(--sand);padding:72px var(--x) 72px;overflow:hidden}
+h2{font:700 clamp(32px,3.35vw,48px)/1.16 var(--d);letter-spacing:-.03em;text-wrap:balance}
+.lead{font-size:19px;color:var(--soft);margin-top:14px;text-wrap:pretty}
+.m{display:grid;grid-template-columns:minmax(0,27fr) minmax(0,73fr);gap:44px;align-items:center;margin-top:48px}
+.book{--w:clamp(190px,20.500vw,296px);--t:32px;width:var(--w);height:calc(var(--w)*1.36);perspective:1700px;margin:0 auto 52px 6px}
+.b3{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(3deg)}
+.front,.edge,.back{position:absolute;top:0}
+.front{inset:0;transform:translateZ(calc(var(--t)/2));background:linear-gradient(90deg,#00000018 0,#0000 3.5%,#0000000d 5%,#0000 7%),#FAF7F3;padding:9% 9% 9% 12%;display:flex;flex-direction:column;container-type:inline-size;overflow:hidden}
+.back{inset:0;transform:translateZ(calc(var(--t)/-2));background:#e9e1d6;box-shadow:-14px 26px 44px 4px #18203355}
+.edge{top:.8%;height:98.4%;width:calc(var(--t) - 3px);left:calc(100% - var(--t)/2 - 1.5px);transform:rotateY(90deg);background:linear-gradient(90deg,#cfc4b5,#f1eae0 22%,#e2d8ca 55%,#efe7dc 80%,#c9bdad)}
+.front img{width:34cqw;height:auto;display:block}
+.lbl{align-self:flex-start;margin-top:auto;background:var(--ye);font:700 max(8px,4.1cqw)/1 var(--d);padding:2.4cqw 3cqw;white-space:nowrap}
+.ttl{font:700 20.5cqw/.94 var(--d);letter-spacing:-.045em;margin-top:5cqw}
+.wave{position:absolute;left:0;right:0;top:27%;width:100%;height:auto}.wave path{fill:none;stroke:var(--or);stroke-width:5;stroke-linejoin:round}
+/* quạt trang */
+.fan{display:grid;grid-template-columns:repeat(3,1fr)}
+.fan li{position:relative;margin:0 7px}.fan li:nth-child(2){z-index:1}
+.pg{display:block;position:relative;width:100%;padding:0;border:0;background:#fff;box-shadow:0 1px 2px #18203326,0 16px 34px #1820332e;cursor:zoom-in;transition:transform .28s cubic-bezier(.2,.75,.25,1),box-shadow .28s}
+.pg img{display:block;width:100%;height:auto}
+.fan li:nth-child(1) .pg{transform:rotate(-3.500deg) translateY(8px)}.fan li:nth-child(2) .pg{transform:translateY(-12px)}.fan li:nth-child(3) .pg{transform:rotate(3.500deg) translateY(8px)}
+.fan li:hover,.fan li:focus-within{z-index:2}
+.fan .pg:hover,.fan .pg:focus-visible{transform:translateY(-14px) scale(1.07)!important;box-shadow:0 2px 4px #18203326,0 28px 54px #18203347}
+.zm{position:absolute;right:12px;bottom:12px;width:40px;height:40px;display:grid;place-items:center;background:var(--ink);color:#fff}
+.fan p{font:600 17px/1.4 var(--d);letter-spacing:-.01em;text-align:center;text-wrap:balance;padding:0 20px;margin-top:38px}
+/* phóng to */
+dialog{border:0;padding:0;margin:auto;background:none;max-width:none;max-height:none;width:min(94vw,860px);color:#fff}
+dialog::backdrop{background:#10151ff0}
+.dh{display:flex;align-items:center;gap:8px;min-height:56px}.dh p{flex:1;font:600 16px/1.35 var(--d)}
+.dh button{flex:none;width:44px;height:44px;display:grid;place-items:center;border:1.5px solid #ffffff80;background:none;color:#fff;transition:background .15s,color .15s}.dh button:hover{background:#fff;color:var(--ink)}
+dialog :focus-visible{outline-color:#fff}
+.dv{max-height:calc(100dvh - 90px);overflow:auto;background:#fff}.dv img{display:block;width:100%;height:auto}
+/* form nhận sách, 2 bước như hero */
+.get{background:#fff;border-top:2px solid var(--ink);margin-top:44px;padding:28px 32px 22px}
+.get form{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;align-items:start}
+h3{margin:0;font:700 23px/1.25 var(--d);letter-spacing:-.02em;text-wrap:balance}h3:focus{outline:0}
+.gt p{color:var(--soft);margin-top:6px;overflow-wrap:anywhere}
+.gf{display:grid;grid-template-columns:1fr 1fr auto;gap:12px 14px;align-items:start}.wide{grid-column:1/-1;min-height:44px;display:flex;flex-direction:column;justify-content:center}
+.get .btn{min-height:50px;margin-top:29px;font-size:16px;white-space:nowrap}.get .lui{margin:0;align-self:flex-start}
+.fi label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.fi input:not([type=checkbox]),.fi select{width:100%;height:50px;border:1px solid var(--field);border-radius:0;background-color:#fff;color:var(--ink);font:16px Mulish,Arial,sans-serif;padding:0 14px;transition:border-color .15s,box-shadow .15s}
+.fi select{appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23182033' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 14px center}
+.fi input::placeholder{color:#6b717d;opacity:1}
+.fi input:not([type=checkbox]):hover,.fi select:hover{border-color:var(--ink)}
+.fi input:not([type=checkbox]):focus,.fi select:focus{outline:0;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+[aria-invalid=true]:not([type=checkbox]){border-color:var(--err)!important}
+.fi label.ok{display:flex;gap:11px;font-weight:400;margin:0;cursor:pointer;line-height:1.4}
+.ok input{appearance:none;flex:none;width:20px;height:20px;margin:1px 0 0;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+.ok input:checked{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M3.5 8.8l3.4 3.4 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E")}
+.er{color:var(--err);font-size:14px;font-weight:600;margin-top:5px}
+.btn{min-height:56px;border:0;border-radius:0;background:var(--or);color:var(--ink);font:700 17px var(--d);cursor:pointer;padding:12px 20px;transition:background .15s,transform .15s}
+.btn:hover{background:var(--or-h);transform:translateY(-1px)}.btn:active{transform:translateY(1px)}
+.lui{justify-self:start;min-height:44px;background:none;border:0;padding:0;font:600 15px Mulish,Arial,sans-serif;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:4px;text-decoration-thickness:2px;margin-top:-6px}.lui:hover{color:var(--or-t)}
+[hidden]{display:none!important}
+.sw{animation:sl .3s ease-out both}@keyframes sl{from{opacity:0;transform:translateX(24px)}}
+@media(max-width:1180px){.get form{grid-template-columns:1fr;gap:18px}}
+@media(max-width:900px){:root{--x:20px}.peek{padding:56px 0 60px}h2,.lead{padding:0 20px}h2{font-size:clamp(28px,7.600vw,40px)}.lead{font-size:17px}
+.m{grid-template-columns:1fr;gap:32px;margin-top:32px}.book{--w:150px;--t:18px;margin:0 auto}
+.fan{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 28px;scrollbar-width:none}.fan::-webkit-scrollbar{display:none}
+.fan li{flex:0 0 min(78%,340px);margin:0;scroll-snap-align:center}.fan li .pg,.fan .pg:hover{transform:none!important}.fan p{margin-top:16px;text-align:left;padding:0}}
+@media(max-width:900px){.get{margin:20px 20px 0;padding:24px 20px 18px}}
+@media(max-width:700px){.gf{grid-template-columns:1fr;gap:14px}.gf .fi.wide{order:1}.gf .btn{order:2;margin-top:0!important;width:100%;white-space:normal}.gf div.wide:not(.fi){order:3}
+dialog{width:100vw;height:100dvh}.dh{padding:6px 12px}.dv{height:calc(100dvh - 72px);max-height:none}.dv img{width:760px}}
+@media(prefers-reduced-motion:reduce){.pg{transition:none}.sw{animation:none}}
+</style>
+</head>
+<body>
+<section class="peek" aria-labelledby="ph">
+<h2 id="ph">Có gì bên trong EQ Handbook?</h2>
+<p class="lead">Trình bày gọn bằng sơ đồ, bảng đối chiếu và checklist — lưu lại tra cứu bất cứ lúc nào.</p>
+<div class="m"><div class="book" role="img" aria-label="Bìa sách EQ Handbook, cẩm nang thực chiến của The New Leaders"><div class="b3" aria-hidden="true"><div class="back"></div><div class="edge"></div><div class="front"><img src="img/tnl.svg" alt=""><svg class="wave" viewBox="0 0 370 120"><path pathLength="1" d="M0 74H88L104 52L122 98L146 12L172 112L194 48L210 84L224 74H370"/></svg><span class="lbl">CẨM NANG THỰC CHIẾN</span><span class="ttl">EQ<br>HAND<br>BOOK</span></div></div></div><ul class="fan"><li><button class="pg" data-i="0" aria-label="Phóng to trang: Nhận ra mình có đang micro-manage"><img src="img/pages/micro-manage.webp" alt="Trang “Sếp có đang micro-manage team?”: 6 dấu hiệu nhận biết, từ liên tục yêu cầu cập nhật đến ám ảnh với tiểu tiết" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Nhận ra mình có đang micro-manage</p></li><li><button class="pg" data-i="1" aria-label="Phóng to trang: Dẫn dắt đội ngũ qua thay đổi"><img src="img/pages/dan-dat-thay-doi.webp" alt="Trang “3 mô hình dẫn dắt thay đổi”: 8 bước của Kotter, khung 7S của McKinsey và mô hình chuyển đổi của Bridges" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Dẫn dắt đội ngũ qua thay đổi</p></li><li><button class="pg" data-i="2" aria-label="Phóng to trang: Hiểu điều gì khiến đội ngũ đổi hành vi"><img src="img/pages/thay-doi-hanh-vi.webp" alt="Trang “5 lý thuyết khoa học giúp lãnh đạo thay đổi hành vi đội ngũ”: EAST, thuyết triển vọng, nghịch lý lựa chọn, mô hình Fogg, hiệu ứng sở hữu" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Hiểu điều gì khiến đội ngũ đổi hành vi</p></li></ul></div>
+<div class="get" id="nhan-sach">
+<form id="q1" novalidate>
+<div class="gt"><h3>Nhận trọn cuốn EQ Handbook</h3><p>Miễn phí, gửi thẳng vào email của bạn.</p></div>
+<div class="gf"><div class="fi"><label for="p-ten">Họ và tên *</label><input id="p-ten" type="text" autocomplete="name"><p class="er" id="p-ten-e" hidden></p></div><div class="fi"><label for="p-email">Email *</label><input id="p-email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="p-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
+<div class="fi wide"><label class="ok"><input id="p-ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="p-ok-e" hidden></p></div></div>
+</form>
+<form id="q2" novalidate hidden>
+<div class="gt"><h3 id="q2h" tabindex="-1">Còn 1 bước để nhận sách</h3><p id="p-who"></p></div>
+<div class="gf"><div class="fi"><label for="p-sdt">Số điện thoại *</label><input id="p-sdt" type="tel" inputmode="tel" autocomplete="tel"><p class="er" id="p-sdt-e" hidden></p></div><div class="fi"><label for="p-cv">Chức vụ *</label><select id="p-cv" autocomplete="organization-title"><option value="">Chọn một</option><option>Quản lý trực tiếp / Senior Manager</option><option>HR Director / L&amp;D Manager</option><option>CEO / Founder / C-level</option><option>Khác</option></select><p class="er" id="p-cv-e" hidden></p></div><button class="btn">Nhận file PDF ngay</button>
+<div class="wide"><button type="button" class="lui" id="p-lui">Sửa họ tên, email</button></div></div>
+</form></div>
+</section>
+<dialog id="zoom" aria-labelledby="zc"><div class="dh"><p id="zc"></p><button id="zp" aria-label="Trang trước"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11.500 3L5.500 9l6 6"/></svg></button><button id="zn" aria-label="Trang sau"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.500 3l6 6-6 6"/></svg></button><button id="zx" aria-label="Đóng"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.500 3.500l11 11M14.500 3.500l-11 11"/></svg></button></div><div class="dv" id="zv" tabindex="0"><img id="zi" alt=""></div></dialog>
+<script>{const $=i=>document.getElementById(i),B=[...document.querySelectorAll('.pg')],D=$('zoom');let n=0;
+const show=i=>{n=(i+B.length)%B.length;const m=B[n].querySelector('img');$('zi').src=m.src;$('zi').alt=m.alt;$('zc').textContent=B[n].nextElementSibling.textContent;$('zv').scrollTo(0,0)};
+B.forEach((b,i)=>b.onclick=()=>{show(i);D.showModal()});
+$('zp').onclick=()=>show(n-1);$('zn').onclick=()=>show(n+1);$('zx').onclick=()=>D.close();
+D.onclick=e=>{if(e.target===D)D.close()};D.onkeydown=e=>{if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1)};
+D.onclose=()=>B[n].focus();
+const go=k=>{$('q1').hidden=k==2;$('q2').hidden=k==1;$('q'+k).classList.add('sw')};
+const chk=(i,ok,m)=>{$(i+'-e').textContent=m;$(i+'-e').hidden=ok;$(i).setAttribute('aria-invalid',!ok);$(i).setAttribute('aria-describedby',i+'-e');return [i,ok]};
+const first=(...a)=>{const b=a.find(x=>!x[1]);if(b)$(b[0]).focus();return !b};
+$('q1').onsubmit=e=>{e.preventDefault();const m=$('p-email').value.trim();if(first(chk('p-ten',$('p-ten').value.trim()!='','Điền họ và tên'),chk('p-email',/^\S+@\S+\.\S+$/.test(m),'Điền email, ví dụ ten@congty.vn'),chk('p-ok',$('p-ok').checked,'Đánh dấu ô này để nhận file'))){$('p-who').textContent='PDF sẽ gửi về '+m;go(2);$('q2h').focus()}};
+// mock-up: chưa gửi dữ liệu đi đâu
+$('q2').onsubmit=e=>{e.preventDefault();const t=$('p-sdt').value.replace(/[^\d+]/g,'');if(first(chk('p-sdt',/^(0|\+?84)\d{9}$/.test(t),'Điền số di động 10 số'),chk('p-cv',$('p-cv').value!='','Chọn chức vụ')))location.href='cam-on.html'};
+$('p-lui').onclick=()=>{go(1);$('p-ten').focus()};
+for(const i of ['p-ten','p-email','p-ok','p-sdt','p-cv'])$(i).addEventListener('input',()=>{$(i+'-e').hidden=true;$(i).removeAttribute('aria-invalid')});
+if(location.hash=='#buoc-2'){$('p-who').textContent='PDF sẽ gửi về email vừa điền';go(2)}}</script>
+</body></html>

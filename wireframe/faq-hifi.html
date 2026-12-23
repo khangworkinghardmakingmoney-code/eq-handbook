@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EQ Handbook · Mock-up FAQ + footer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--field:#858a94;--err:#b3261e;--or-h:#ff7650;--or-t:#B8370F;--paper:#FAF7F3;--sand:#EFE8DD;--ink:#182033;--soft:#4f586a;--or:#FF5F36;--ye:#FFC200;--d:"Be Vietnam Pro",Arial,sans-serif;--x:max(40px,calc((100vw - 1280px)/2))}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{font:16px/1.5 Mulish,Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+h2,p{margin:0}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.faq{padding:88px var(--x) 72px}
+.q{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:72px}
+h2{font:700 clamp(32px,3.35vw,48px)/1.16 var(--d);letter-spacing:-.03em;text-wrap:balance}
+.ask{font-size:18px;color:var(--soft);margin-top:16px}.ask a{display:inline-flex;align-items:center;min-height:44px}
+.q a{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:4px}.q a:hover{color:var(--or-t)}
+details{border-top:1px solid #cfc5b8}details:first-child{border-top:2px solid var(--ink)}details:last-child{border-bottom:1px solid #cfc5b8}
+summary{display:flex;align-items:center;gap:24px;padding:22px 0;min-height:44px;cursor:pointer;list-style:none;font:600 20px/1.4 var(--d);letter-spacing:-.01em}summary::-webkit-details-marker{display:none}
+summary>span:first-child{flex:1}.nw{white-space:nowrap}
+.pm{flex:none;width:32px;height:32px;position:relative;background:#ffe2d8;transition:background .15s}summary:hover .pm{background:var(--or)}
+.pm::before,.pm::after{content:"";position:absolute;left:9px;top:15px;width:14px;height:2px;background:var(--ink);transition:transform .2s}.pm::after{transform:rotate(90deg)}details[open] .pm::after{transform:none}
+details p{font-size:18px;line-height:1.55;color:var(--soft);padding:0 56px 26px 0;text-wrap:pretty}
+/* form nhận sách, 2 bước như hero */
+.get{background:#fff;border-top:2px solid var(--ink);margin-top:64px;padding:28px 32px 22px}
+.get form{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;align-items:start}
+h3{margin:0;font:700 23px/1.25 var(--d);letter-spacing:-.02em;text-wrap:balance}h3:focus{outline:0}
+.gt p{color:var(--soft);margin-top:6px;overflow-wrap:anywhere}
+.gf{display:grid;grid-template-columns:1fr 1fr auto;gap:12px 14px;align-items:start}.wide{grid-column:1/-1;min-height:44px;display:flex;flex-direction:column;justify-content:center}
+.get .btn{min-height:50px;margin-top:29px;font-size:16px;white-space:nowrap}.get .lui{margin:0;align-self:flex-start}
+.fi label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.fi input:not([type=checkbox]),.fi select{width:100%;height:50px;border:1px solid var(--field);border-radius:0;background-color:#fff;color:var(--ink);font:16px Mulish,Arial,sans-serif;padding:0 14px;transition:border-color .15s,box-shadow .15s}
+.fi select{appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23182033' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 14px center}
+.fi input::placeholder{color:#6b717d;opacity:1}
+.fi input:not([type=checkbox]):hover,.fi select:hover{border-color:var(--ink)}
+.fi input:not([type=checkbox]):focus,.fi select:focus{outline:0;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+[aria-invalid=true]:not([type=checkbox]){border-color:var(--err)!important}
+.fi label.ok{display:flex;gap:11px;font-weight:400;margin:0;cursor:pointer;line-height:1.4}
+.ok input{appearance:none;flex:none;width:20px;height:20px;margin:1px 0 0;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+.ok input:checked{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17'%3E%3Cpath d='M3.5 8.8l3.4 3.4 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E")}
+.er{color:var(--err);font-size:14px;font-weight:600;margin-top:5px}
+.btn{min-height:56px;border:0;border-radius:0;background:var(--or);color:var(--ink);font:700 17px var(--d);cursor:pointer;padding:12px 20px;transition:background .15s,transform .15s}
+.btn:hover{background:var(--or-h);transform:translateY(-1px)}.btn:active{transform:translateY(1px)}
+.lui{justify-self:start;min-height:44px;background:none;border:0;padding:0;font:600 15px Mulish,Arial,sans-serif;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:4px;text-decoration-thickness:2px;margin-top:-6px}.lui:hover{color:var(--or-t)}
+[hidden]{display:none!important}
+.sw{animation:sl .3s ease-out both}@keyframes sl{from{opacity:0;transform:translateX(24px)}}
+@media(max-width:1180px){.get form{grid-template-columns:1fr;gap:18px}}
+.ft{display:flex;align-items:center;gap:8px 32px;padding:20px var(--x);border-top:1px solid #ded6cb;font-size:15px;color:var(--soft)}.ft span{flex:1}
+.ft a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-underline-offset:4px;text-decoration-color:#8c837c}.ft a:hover{text-decoration-color:var(--or)}
+.dm{position:fixed;left:50%;bottom:24px;translate:-50% 0;z-index:9;width:max-content;max-width:calc(100vw - 32px);background:var(--ink);color:#fff;padding:14px 20px;font-weight:600}
+@media(max-width:900px){:root{--x:20px}.faq{padding:56px 20px 48px}.q{grid-template-columns:1fr;gap:28px}h2{font-size:clamp(28px,7.600vw,40px)}.ask{font-size:17px;margin-top:8px}summary{font-size:18px;gap:16px;padding:18px 0}details p{font-size:17px;padding-right:0}.get{margin-top:44px;padding:24px 20px 18px}.ft{flex-wrap:wrap}.ft span{flex:1 0 100%}}
+@media(max-width:700px){.gf{grid-template-columns:1fr;gap:14px}.gf .fi.wide{order:1}.gf .btn{order:2;margin-top:0!important;width:100%;white-space:normal}.gf div.wide:not(.fi){order:3}}
+@media(prefers-reduced-motion:reduce){.sw{animation:none}.pm::after{transition:none}}
+</style>
+</head>
+<body>
+<section class="faq" aria-labelledby="fh">
+<div class="q"><div><h2 id="fh">Câu hỏi thường gặp</h2><p class="ask">Cần hỏi thêm:<br><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a></p></div>
+<div><details open><summary><span>Cuốn EQ Handbook có miễn phí không?</span><span class="pm" aria-hidden="true"></span></summary><p>Có. Bạn điền họ tên, email, số điện thoại và chức vụ để mở và tải ngay bản PDF.</p></details>
+<details><summary><span>Tôi có thể chia sẻ cho đội quản lý trong công ty không?</span><span class="pm" aria-hidden="true"></span></summary><p>Hoàn toàn được — bạn có thể gửi link trang này để đồng nghiệp tải trực tiếp và dùng chung trong các buổi họp nội bộ.</p></details>
+<details><summary><span>Công ty muốn cử nhóm <span class="nw">3–5 người</span> học Leading with Impact hoặc thiết kế lớp riêng?</span><span class="pm" aria-hidden="true"></span></summary><p>Xem gói nhóm tại <a href="https://thenewleaders.asia/vi/courses/leading-with-impact?utm_source=eq_handbook_lp&amp;utm_medium=web&amp;utm_campaign=lwi_2027&amp;utm_content=faq_course" target="_blank" rel="noopener">trang khóa học</a> hoặc nhắn <a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a> để được tư vấn lịch và xuất hóa đơn doanh nghiệp.</p></details></div></div>
+<div class="get" id="tai-sach">
+<form id="r1" novalidate>
+<div class="gt"><h3>Mang EQ Handbook vào buổi họp tới</h3><p>Miễn phí, gửi thẳng vào email của bạn.</p></div>
+<div class="gf"><div class="fi"><label for="f-ten">Họ và tên *</label><input id="f-ten" type="text" autocomplete="name"><p class="er" id="f-ten-e" hidden></p></div><div class="fi"><label for="f-email">Email *</label><input id="f-email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="f-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
+<div class="fi wide"><label class="ok"><input id="f-ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="f-ok-e" hidden></p></div></div>
+</form>
+<form id="r2" novalidate hidden>
+<div class="gt"><h3 id="r2h" tabindex="-1">Còn 1 bước để nhận sách</h3><p id="f-who"></p></div>
+<div class="gf"><div class="fi"><label for="f-sdt">Số điện thoại *</label><input id="f-sdt" type="tel" inputmode="tel" autocomplete="tel"><p class="er" id="f-sdt-e" hidden></p></div><div class="fi"><label for="f-cv">Chức vụ *</label><select id="f-cv" autocomplete="organization-title"><option value="">Chọn một</option><option>Quản lý trực tiếp / Senior Manager</option><option>HR Director / L&amp;D Manager</option><option>CEO / Founder / C-level</option><option>Khác</option></select><p class="er" id="f-cv-e" hidden></p></div><button class="btn">Nhận file PDF ngay</button>
+<div class="wide"><button type="button" class="lui" id="f-lui">Sửa họ tên, email</button></div></div>
+</form></div>
+</section>
+<footer class="ft"><span>© 2026 The New Leaders</span><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a><a href="#" id="cs">Chính sách bảo mật</a></footer>
+<p class="dm" id="dm" role="status" hidden></p>
+<script>{const $=i=>document.getElementById(i);
+const go=k=>{$('r1').hidden=k==2;$('r2').hidden=k==1;$('r'+k).classList.add('sw')};
+const chk=(i,ok,m)=>{$(i+'-e').textContent=m;$(i+'-e').hidden=ok;$(i).setAttribute('aria-invalid',!ok);$(i).setAttribute('aria-describedby',i+'-e');return [i,ok]};
+const first=(...a)=>{const b=a.find(x=>!x[1]);if(b)$(b[0]).focus();return !b};
+$('r1').onsubmit=e=>{e.preventDefault();const m=$('f-email').value.trim();if(first(chk('f-ten',$('f-ten').value.trim()!='','Điền họ và tên'),chk('f-email',/^\S+@\S+\.\S+$/.test(m),'Điền email, ví dụ ten@congty.vn'),chk('f-ok',$('f-ok').checked,'Đánh dấu ô này để nhận file'))){$('f-who').textContent='PDF sẽ gửi về '+m;go(2);$('r2h').focus()}};
+// mock-up: chưa gửi dữ liệu đi đâu
+$('r2').onsubmit=e=>{e.preventDefault();const t=$('f-sdt').value.replace(/[^\d+]/g,'');if(first(chk('f-sdt',/^(0|\+?84)\d{9}$/.test(t),'Điền số di động 10 số'),chk('f-cv',$('f-cv').value!='','Chọn chức vụ')))location.href='cam-on.html'};
+$('f-lui').onclick=()=>{go(1);$('f-ten').focus()};
+for(const i of ['f-ten','f-email','f-ok','f-sdt','f-cv'])$(i).addEventListener('input',()=>{$(i+'-e').hidden=true;$(i).removeAttribute('aria-invalid')});
+if(location.hash=='#buoc-2'){$('f-who').textContent='PDF sẽ gửi về email vừa điền';go(2)}
+// demo: chưa có link thật
+let h;$('cs').onclick=e=>{e.preventDefault();$('dm').textContent='Bản demo: chưa có link chính sách bảo mật.';$('dm').hidden=false;clearTimeout(h);h=setTimeout(()=>$('dm').hidden=true,3500)}}</script>
+</body></html>

@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Editor / Claude Code
+.vscode/
+.idea/
+.claude/
+
+# Bản nháp: chỉ giữ file nguồn của từng phần
+wireframe/*
+!wireframe/*-hifi.html
+!wireframe/ghep.py
+wireframe/cam-on-hifi.html
