@@ -245,11 +245,20 @@ html,body{margin:0}
 .s4 h2{font:700 clamp(32px,3.35vw,48px)/1.16 var(--d);letter-spacing:-.03em;text-wrap:balance}
 .s4 .lead{font-size:19px;color:var(--soft);margin-top:14px;text-wrap:pretty}
 .s4 .m{display:grid;grid-template-columns:minmax(0,27fr) minmax(0,73fr);gap:44px;align-items:center;margin-top:48px}
-.s4 .book{--w:clamp(190px,20.500vw,296px);--t:32px;width:var(--w);height:calc(var(--w)*1.36);perspective:1700px;margin:0 auto 52px 6px}
+.s4 .book{--w:clamp(190px,20.500vw,296px);--t:32px;width:var(--w);height:calc(var(--w)*1.36);perspective:1700px;margin:0 auto 52px 6px;position:relative;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.s4 .book:active{cursor:grabbing}
 .s4 .b3{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(3deg)}
-.s4 .front,.s4 .edge,.s4 .back{position:absolute;top:0}
+.s4 .b3>*{position:absolute;top:0}
+.s4 .front,.s4 .back,.s4 .gay{backface-visibility:hidden}
 .s4 .front{inset:0;transform:translateZ(calc(var(--t)/2));background:linear-gradient(90deg,#00000018 0,#0000 3.5%,#0000000d 5%,#0000 7%),#FAF7F3;padding:9% 9% 9% 12%;display:flex;flex-direction:column;container-type:inline-size;overflow:hidden}
-.s4 .back{inset:0;transform:translateZ(calc(var(--t)/-2));background:#e9e1d6;box-shadow:-14px 26px 44px 4px #14111055}
+.s4 .back{inset:0;transform:rotateY(180deg) translateZ(calc(var(--t)/2));background:linear-gradient(270deg,#00000018 0,#0000 3.5%,#0000000d 5%,#0000 7%),#FAF7F3;display:grid;place-items:center;border-bottom:calc(var(--t)*.6) solid var(--or)}
+.s4 .back img{width:42%;height:auto}
+.s4 .gay{left:calc(var(--t)/-2);width:var(--t);height:100%;transform:rotateY(-90deg);background:linear-gradient(90deg,#0002,#0000 25% 75%,#0002),var(--or);display:grid;place-items:center}
+.s4 .gay span{writing-mode:vertical-rl;white-space:nowrap;font:700 calc(var(--t)*.42)/1 var(--d);letter-spacing:.02em;color:#141110}
+.s4 .tren,.s4 .duoi{left:.6%;width:98.6%;height:calc(var(--t) - 3px);background:repeating-linear-gradient(0deg,#efe7dc 0 2px,#d9cebf 2px 3px)}
+.s4 .tren{top:calc(var(--t)/-2 + 1.5px + .8%);transform:rotateX(90deg)}
+.s4 .duoi{top:auto;bottom:calc(var(--t)/-2 + 1.5px + .8%);transform:rotateX(-90deg)}
+.s4 .bong{position:absolute;inset:6% 0 -4% 0;background:#3a2a20;opacity:.34;filter:blur(24px);pointer-events:none;transform:translate(-8px,18px)}
 .s4 .edge{top:.8%;height:98.4%;width:calc(var(--t) - 3px);left:calc(100% - var(--t)/2 - 1.5px);transform:rotateY(90deg);background:linear-gradient(90deg,#cfc4b5,#f1eae0 22%,#e2d8ca 55%,#efe7dc 80%,#c9bdad)}
 .s4 .front img{width:34cqw;height:auto;display:block}
 .s4 .lbl{align-self:flex-start;margin-top:auto;background:var(--ye);font:700 max(8px,4.1cqw)/1 var(--d);padding:2.4cqw 3cqw;white-space:nowrap}
@@ -532,7 +541,7 @@ html,body{margin:0}
 <div class="fw in" id="form" style="--i:4">
 <form id="b1" novalidate>
 <div class="two"><div class="fi"><label for="ten">Họ và tên *</label><input id="ten" type="text" autocomplete="name"><p class="er" id="ten-e" hidden></p></div>
-<div class="fi"><label for="email">Email *</label><input id="email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="email-e" hidden></p></div></div>
+<div class="fi"><label for="email">Email doanh nghiệp *</label><input id="email" type="email" autocomplete="email"><p class="er" id="email-e" hidden></p></div></div>
 <div class="fi"><label class="ok"><input id="ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="ok-e" hidden></p></div>
 <button class="btn">Tải EQ Handbook miễn phí</button>
 <p class="sm">Nhận ngay file PDF qua email &amp; mở đọc trực tiếp sau khi đăng ký.</p>
@@ -584,11 +593,11 @@ html,body{margin:0}
 <section class="peek" aria-labelledby="ph">
 <h2 id="ph">Có gì bên trong EQ Handbook?</h2>
 <p class="lead">Trình bày gọn bằng sơ đồ, bảng đối chiếu và checklist — lưu lại tra cứu bất cứ lúc nào.</p>
-<div class="m"><div class="book" role="img" aria-label="Bìa sách EQ Handbook, cẩm nang thực chiến của The New Leaders"><div class="b3" aria-hidden="true"><div class="back"></div><div class="edge"></div><div class="front"><img loading="lazy" src="img/tnl.svg" alt=""><svg class="wave" viewBox="0 0 370 120"><path pathLength="1" d="M0 74H88L104 52L122 98L146 12L172 112L194 48L210 84L224 74H370"/></svg><span class="lbl">CẨM NANG THỰC CHIẾN</span><span class="ttl">EQ<br>HAND<br>BOOK</span></div></div></div><ul class="fan"><li><button class="pg" data-i="0" aria-label="Phóng to trang: Nhận ra mình có đang micro-manage"><img loading="lazy" src="img/pages/micro-manage.webp" alt="Trang “Sếp có đang micro-manage team?”: 6 dấu hiệu nhận biết, từ liên tục yêu cầu cập nhật đến ám ảnh với tiểu tiết" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Nhận ra mình có đang micro-manage</p></li><li><button class="pg" data-i="1" aria-label="Phóng to trang: Dẫn dắt đội ngũ qua thay đổi"><img loading="lazy" src="img/pages/dan-dat-thay-doi.webp" alt="Trang “3 mô hình dẫn dắt thay đổi”: 8 bước của Kotter, khung 7S của McKinsey và mô hình chuyển đổi của Bridges" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Dẫn dắt đội ngũ qua thay đổi</p></li><li><button class="pg" data-i="2" aria-label="Phóng to trang: Hiểu điều gì khiến đội ngũ đổi hành vi"><img loading="lazy" src="img/pages/thay-doi-hanh-vi.webp" alt="Trang “5 lý thuyết khoa học giúp lãnh đạo thay đổi hành vi đội ngũ”: EAST, thuyết triển vọng, nghịch lý lựa chọn, mô hình Fogg, hiệu ứng sở hữu" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Hiểu điều gì khiến đội ngũ đổi hành vi</p></li></ul></div>
+<div class="m"><div class="book" role="img" aria-label="Bìa sách EQ Handbook, cẩm nang thực chiến của The New Leaders"><div class="bong"></div><div class="b3" aria-hidden="true"><div class="back"><img loading="lazy" src="img/tnl.svg" alt="" draggable="false"></div><div class="gay"><span>EQ HANDBOOK</span></div><div class="tren"></div><div class="duoi"></div><div class="edge"></div><div class="front"><img loading="lazy" src="img/tnl.svg" alt=""><svg class="wave" viewBox="0 0 370 120"><path pathLength="1" d="M0 74H88L104 52L122 98L146 12L172 112L194 48L210 84L224 74H370"/></svg><span class="lbl">CẨM NANG THỰC CHIẾN</span><span class="ttl">EQ<br>HAND<br>BOOK</span></div></div></div><ul class="fan"><li><button class="pg" data-i="0" aria-label="Phóng to trang: Nhận ra mình có đang micro-manage"><img loading="lazy" src="img/pages/micro-manage.webp" alt="Trang “Sếp có đang micro-manage team?”: 6 dấu hiệu nhận biết, từ liên tục yêu cầu cập nhật đến ám ảnh với tiểu tiết" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Nhận ra mình có đang micro-manage</p></li><li><button class="pg" data-i="1" aria-label="Phóng to trang: Dẫn dắt đội ngũ qua thay đổi"><img loading="lazy" src="img/pages/dan-dat-thay-doi.webp" alt="Trang “3 mô hình dẫn dắt thay đổi”: 8 bước của Kotter, khung 7S của McKinsey và mô hình chuyển đổi của Bridges" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Dẫn dắt đội ngũ qua thay đổi</p></li><li><button class="pg" data-i="2" aria-label="Phóng to trang: Hiểu điều gì khiến đội ngũ đổi hành vi"><img loading="lazy" src="img/pages/thay-doi-hanh-vi.webp" alt="Trang “5 lý thuyết khoa học giúp lãnh đạo thay đổi hành vi đội ngũ”: EAST, thuyết triển vọng, nghịch lý lựa chọn, mô hình Fogg, hiệu ứng sở hữu" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Hiểu điều gì khiến đội ngũ đổi hành vi</p></li></ul></div>
 <div class="get" id="nhan-sach">
 <form id="q1" novalidate>
 <div class="gt"><h3>Nhận trọn cuốn EQ Handbook</h3><p>Miễn phí, gửi thẳng vào email của bạn.</p></div>
-<div class="gf"><div class="fi"><label for="p-ten">Họ và tên *</label><input id="p-ten" type="text" autocomplete="name"><p class="er" id="p-ten-e" hidden></p></div><div class="fi"><label for="p-email">Email *</label><input id="p-email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="p-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
+<div class="gf"><div class="fi"><label for="p-ten">Họ và tên *</label><input id="p-ten" type="text" autocomplete="name"><p class="er" id="p-ten-e" hidden></p></div><div class="fi"><label for="p-email">Email doanh nghiệp *</label><input id="p-email" type="email" autocomplete="email"><p class="er" id="p-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
 <div class="fi wide"><label class="ok"><input id="p-ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="p-ok-e" hidden></p></div></div>
 </form>
 <form id="q2" novalidate hidden>
@@ -629,7 +638,7 @@ html,body{margin:0}
 <div class="get" id="tai-sach">
 <form id="r1" novalidate>
 <div class="gt"><h3>Mang EQ Handbook vào buổi họp tới</h3><p>Miễn phí, gửi thẳng vào email của bạn.</p></div>
-<div class="gf"><div class="fi"><label for="f-ten">Họ và tên *</label><input id="f-ten" type="text" autocomplete="name"><p class="er" id="f-ten-e" hidden></p></div><div class="fi"><label for="f-email">Email *</label><input id="f-email" type="email" autocomplete="email" placeholder="Nên dùng email công việc"><p class="er" id="f-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
+<div class="gf"><div class="fi"><label for="f-ten">Họ và tên *</label><input id="f-ten" type="text" autocomplete="name"><p class="er" id="f-ten-e" hidden></p></div><div class="fi"><label for="f-email">Email doanh nghiệp *</label><input id="f-email" type="email" autocomplete="email"><p class="er" id="f-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
 <div class="fi wide"><label class="ok"><input id="f-ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="f-ok-e" hidden></p></div></div>
 </form>
 <form id="r2" novalidate hidden>
@@ -725,6 +734,34 @@ $('q1').onsubmit=e=>{e.preventDefault();const m=$('p-email').value.trim();if(fir
 $('q2').onsubmit=e=>{e.preventDefault();const t=$('p-sdt').value.replace(/[^\d+]/g,'');if(first(chk('p-sdt',/^(0|\+?84)\d{9}$/.test(t),'Điền số di động 10 số'),chk('p-cv',$('p-cv').value!='','Chọn chức vụ')))location.href='cam-on.html'};
 $('p-lui').onclick=()=>{go(1);$('p-ten').focus()};
 for(const i of ['p-ten','p-email','p-ok','p-sdt','p-cv'])$(i).addEventListener('input',()=>{$(i+'-e').hidden=true;$(i).removeAttribute('aria-invalid')});}
+/* sách phần 4: xoay một vòng khi cuộn tới, lơ lửng, nghiêng theo chuột, kéo hoặc bấm để xoay */
+(()=>{
+const khu=document.querySelector('.peek .m'),book=khu.querySelector('.book'),b3=book.querySelector('.b3'),bong=book.querySelector('.bong');
+const it=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let truoc=0,vao=-1,pha=0,raf=0,mx=0,my=0,cx=0,cy=0,keo=null,xoay=0,dich=0;
+function ve(t){
+  const dt=Math.min(50,Math.max(0,t-truoc));truoc=t;
+  if(vao>=0&&vao<1)vao=Math.min(1,vao+dt/1700);
+  const e=it||vao<0?1:1-Math.pow(1-vao,4);
+  if(!it&&vao===1)pha+=dt/1000;
+  const k=1-Math.exp(-dt/140);cx+=(mx-cx)*k;cy+=(my-cy)*k;xoay+=(dich-xoay)*(keo||it?1:1-Math.exp(-dt/260));
+  const s=Math.sin(pha*1.05),n=Math.sin(pha*1.4);
+  const ry=-24-360*(1-e)+s*7+cx*14+xoay,rx=3+n*1.5-cy*8,y=n*-6;
+  b3.style.transform=`translateY(${y.toFixed(2)}px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+  bong.style.transform=`translate(-8px,${(18+n*4).toFixed(1)}px) scaleX(${(.25+.75*Math.abs(Math.cos(ry*Math.PI/180))).toFixed(3)})`;
+  raf=requestAnimationFrame(ve);
+}
+new IntersectionObserver(([x])=>{cancelAnimationFrame(raf);if(x.isIntersecting){truoc=performance.now();raf=requestAnimationFrame(ve)}}).observe(book);
+new IntersectionObserver(([x],o)=>{if(x.isIntersecting){vao=0;o.disconnect()}},{threshold:.55}).observe(book);
+if(!it){khu.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||keo)return;const r=book.getBoundingClientRect(),c=v=>Math.max(-1,Math.min(1,v));mx=c((e.clientX-r.left-r.width/2)/r.width);my=c((e.clientY-r.top-r.height/2)/r.height)});
+khu.addEventListener('pointerleave',()=>{mx=my=0})}
+book.addEventListener('pointerdown',e=>{if(e.button)return;keo={x:e.clientX,g:xoay,d:0};book.setPointerCapture(e.pointerId)});
+book.addEventListener('pointermove',e=>{if(keo){keo.d=e.clientX-keo.x;if(Math.abs(keo.d)>6)dich=keo.g+keo.d*.6}});
+const tha=()=>{const k=keo;keo=null;dich=Math.round(dich/360)*360;return k};
+book.addEventListener('pointercancel',tha);
+book.addEventListener('pointerup',()=>{const k=tha();if(k&&Math.abs(k.d)<=6&&!it)dich+=360});
+book.addEventListener('dragstart',e=>e.preventDefault());
+})();
 // 5. bridge
 {const $=i=>document.getElementById(i),t=$('tk'),N=t.children.length,calm=matchMedia('(prefers-reduced-motion:reduce)');let n=0;
 const go=i=>{n=(i+N)%N;$('ct').textContent=n+1+'/'+N;t.scrollTo({left:n*t.clientWidth,behavior:calm.matches?'auto':'smooth'})};
