@@ -69,8 +69,8 @@ html,body{margin:0}
 .s1 h1{font:700 clamp(34px,3.35vw,48px)/1.14 var(--d);letter-spacing:-.03em;text-wrap:balance}
 .s1 .lead{font-size:18px;line-height:1.5;color:var(--soft);margin-top:14px;max-width:58ch;text-wrap:pretty}
 .s1 .ben{margin-top:18px;display:grid;gap:10px}
-.s1 .ben li{display:grid;grid-template-columns:32px 1fr;gap:14px;align-items:center;line-height:1.4;text-wrap:balance}
-.s1 .ben svg{width:32px;height:32px;padding:6px;background:#ffe2d8;stroke:var(--ink);fill:none;stroke-width:1.7;stroke-linecap:square}
+.s1 .ben li{position:relative;padding-left:20px;line-height:1.45;text-wrap:pretty}
+.s1 .ben li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;background:var(--or)}
 .s1 .fw{margin-top:22px;padding-top:20px;border-top:2px solid var(--ink);min-height:268px}
 .s1 form{display:grid;gap:14px}
 .s1 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -115,7 +115,6 @@ html,body{margin:0}
 .s1 .lead{font-size:17px}
 }
 @media(max-width:560px){
-.s1 .ben li{align-items:start}
 .s1 .two{grid-template-columns:1fr}
 .s1 .btn{font-size:16px}
 }
@@ -532,11 +531,11 @@ html,body{margin:0}
 <div class="tx">
 <p class="eb in" style="--i:0">TÀI LIỆU MIỄN PHÍ · THE NEW LEADERS</p>
 <h1 class="in" style="--i:1">Cẩm nang EQ thực chiến cho nhà quản lý bận rộn</h1>
-<p class="lead in" style="--i:2">Hiểu nhanh cảm xúc đội ngũ, giữ bình tĩnh dưới áp lực và gỡ rối những cuộc trò chuyện khó — tóm gọn để mở ra dùng ngay trước giờ họp.</p>
+<p class="lead in" style="--i:2">Hiểu nhanh cảm xúc đội ngũ, giữ bình tĩnh dưới áp lực và gỡ rối những cuộc trò chuyện khó. Đủ gọn để mở ra xem trước giờ họp.</p>
 <ul class="ben in" style="--i:3">
-<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1.5 10S4.5 4.5 10 4.5 18.500 10 18.500 10 15.500 15.500 10 15.500 1.500 10 1.500 10Z"/><circle cx="10" cy="10" r="2.400"/></svg>Nhìn rõ điểm mù giữa cách bạn nghĩ mình đang dẫn dắt và cách đội ngũ trải nghiệm.</li>
-<li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M8 7v6M12 7v6"/></svg>Giữ nhịp phản hồi bình tĩnh thay vì phản xạ vội khi deadline và thay đổi dồn ép.</li>
-<li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3.500H18V14H9L5 17.500V14H2Z"/><path d="M6 7.300H14M6 10.300H11"/></svg>Có sẵn khung câu hỏi góp ý để nhân sự nhận trách nhiệm thay vì phòng thủ.</li>
+<li>Nhìn rõ điểm mù giữa cách bạn nghĩ mình đang dẫn dắt và cách đội ngũ trải nghiệm.</li>
+<li>Phản hồi chậm lại một nhịp khi deadline và thay đổi dồn tới.</li>
+<li>Có sẵn khung câu hỏi góp ý để nhân sự nhận trách nhiệm thay vì phòng thủ.</li>
 </ul>
 <div class="fw in" id="form" style="--i:4">
 <form id="b1" novalidate>
@@ -571,20 +570,20 @@ html,body{margin:0}
 <!-- 3. usecase -->
 <div class="s3">
 <section class="use" id="dung-khi-nao" aria-labelledby="uh">
-<div class="top"><h2 id="uh">Một cuốn cẩm nang,<br>3&nbsp;tình huống dùng ngay</h2><a class="up" href="#form">Tải miễn phí về dùng ngay <svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 13V2M1.5 6.200L6 1.700l4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+<div class="top"><h2 id="uh">EQ Handbook giúp gì<br>cho từng cấp quản lý?</h2><a class="up" href="#form">Tải miễn phí <svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M6 13V2M1.5 6.200L6 1.700l4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
 <table>
 <colgroup><col class="c1"><col class="c2"><col></colgroup>
-<thead><tr><th scope="col">Ai tải</th><th scope="col">Sử dụng khi nào?</th><th scope="col"><span class="sr">Nội dung trong sách</span></th></tr></thead>
+<thead><tr><th scope="col">Dành cho ai</th><th scope="col">Sử dụng khi nào?</th><th scope="col">Các công cụ phù hợp</th></tr></thead>
 <tbody>
 <tr><th scope="row"><h3>C-Level <span>CEO / Founder</span></h3></th>
 <td><span class="lb">Sử dụng khi nào?</span><p>Khi họp xong ai cũng gật đầu nhưng không ai nói thật, hoặc đội ngũ mệt mỏi giữa lúc siết nguồn lực &amp; chuyển đổi AI.</p></td>
-<td><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M42 16H68V42H42Z" fill="#FF5F36" stroke="none"/><path d="M16 16H68V68H16ZM42 16V68M16 42H68"/><path d="M46.500 29S49.500 24 55 24 63.500 29 63.500 29 60.500 34 55 34 46.500 29 46.500 29Z"/><circle cx="55" cy="29" r="1.500" fill="#141110"/></svg><p>Cách soi nhanh điểm mù giao tiếp và tải nhận thức ngầm của đội ngũ.</p></div></td></tr>
-<tr><th scope="row"><h3>Quản lý phòng Nhân sự <span>HR Director, L&amp;D Manager</span></h3></th>
+<td><span class="lb">Các công cụ phù hợp</span><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M42 16H68V42H42Z" fill="#FF5F36" stroke="none"/><path d="M16 16H68V68H16ZM42 16V68M16 42H68"/><path d="M46.500 29S49.500 24 55 24 63.500 29 63.500 29 60.500 34 55 34 46.500 29 46.500 29Z"/><circle cx="55" cy="29" r="1.500" fill="#141110"/></svg><p>Cách nhận ra điểm mù giao tiếp và lúc đội ngũ đang quá tải.</p></div></td></tr>
+<tr><th scope="row"><h3>Quản lý phòng Nhân&nbsp;sự <span>HR Director, L&amp;D Manager</span></h3></th>
 <td><span class="lb">Sử dụng khi nào?</span><p>Khi cần một tài liệu nền thống nhất ngôn ngữ EQ cho tầng quản lý cấp trung, nhất là mùa đánh giá cuối năm.</p></td>
-<td><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M43 17H69V28H43Z" fill="#FF5F36" stroke="none"/><path d="M15 17H69V67H15ZM42 17V67M15 28H69"/><path d="M21 38H35M21 47H32M21 56H35M49 38H63M49 47H60M49 56H63"/></svg><p>Bộ sơ đồ &amp; bảng đối chiếu dễ trích dùng chung trong buổi 1:1 và thảo luận nội bộ.</p></div></td></tr>
+<td><span class="lb">Các công cụ phù hợp</span><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M43 17H69V28H43Z" fill="#FF5F36" stroke="none"/><path d="M15 17H69V67H15ZM42 17V67M15 28H69"/><path d="M21 38H35M21 47H32M21 56H35M49 38H63M49 47H60M49 56H63"/></svg><p>Bộ sơ đồ &amp; bảng đối chiếu dễ trích dùng chung trong buổi 1:1 và thảo luận nội bộ.</p></div></td></tr>
 <tr><th scope="row"><h3>Quản lý cấp cao <span>Senior Manager</span></h3></th>
 <td><span class="lb">Sử dụng khi nào?</span><p>Trước buổi họp 1:1, lúc góp ý dễ làm nhân sự phòng thủ, hoặc khi mình hay phản ứng vội vì áp lực.</p></td>
-<td><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M14 17H54V39H29L21 47V39H14Z"/><path d="M21 25H47M21 31H38"/><path d="M70 37V59H63L55 67V59H36V47" stroke="#FF5F36" stroke-width="3"/><path d="M44 51H62" stroke="#FF5F36" stroke-width="3"/></svg><p>Khung phản hồi theo hành vi và câu hỏi mở giúp người nghe muốn thay đổi.</p></div></td></tr>
+<td><span class="lb">Các công cụ phù hợp</span><div class="get"><svg viewBox="0 0 84 84" aria-hidden="true" fill="none" stroke="#141110" stroke-width="2"><path d="M14 17H54V39H29L21 47V39H14Z"/><path d="M21 25H47M21 31H38"/><path d="M70 37V59H63L55 67V59H36V47" stroke="#FF5F36" stroke-width="3"/><path d="M44 51H62" stroke="#FF5F36" stroke-width="3"/></svg><p>Khung phản hồi theo hành vi và câu hỏi mở giúp người nghe muốn thay đổi.</p></div></td></tr>
 </tbody></table>
 </section>
 </div>
@@ -592,7 +591,7 @@ html,body{margin:0}
 <div class="s4">
 <section class="peek" aria-labelledby="ph">
 <h2 id="ph">Có gì bên trong EQ Handbook?</h2>
-<p class="lead">Trình bày gọn bằng sơ đồ, bảng đối chiếu và checklist — lưu lại tra cứu bất cứ lúc nào.</p>
+<p class="lead">Trình bày gọn bằng sơ đồ, bảng đối chiếu và checklist. Lưu lại để xem khi cần.</p>
 <div class="m"><div class="book" role="img" aria-label="Bìa sách EQ Handbook, cẩm nang thực chiến của The New Leaders"><div class="bong"></div><div class="b3" aria-hidden="true"><div class="back"><img loading="lazy" src="img/tnl.svg" alt="" draggable="false"></div><div class="gay"><span>EQ HANDBOOK</span></div><div class="tren"></div><div class="duoi"></div><div class="edge"></div><div class="front"><img loading="lazy" src="img/tnl.svg" alt=""><svg class="wave" viewBox="0 0 370 120"><path pathLength="1" d="M0 74H88L104 52L122 98L146 12L172 112L194 48L210 84L224 74H370"/></svg><span class="lbl">CẨM NANG THỰC CHIẾN</span><span class="ttl">EQ<br>HAND<br>BOOK</span></div></div></div><ul class="fan"><li><button class="pg" data-i="0" aria-label="Phóng to trang: Nhận ra mình có đang micro-manage"><img loading="lazy" src="img/pages/micro-manage.webp" alt="Trang “Sếp có đang micro-manage team?”: 6 dấu hiệu nhận biết, từ liên tục yêu cầu cập nhật đến ám ảnh với tiểu tiết" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Nhận ra mình có đang micro-manage</p></li><li><button class="pg" data-i="1" aria-label="Phóng to trang: Dẫn dắt đội ngũ qua thay đổi"><img loading="lazy" src="img/pages/dan-dat-thay-doi.webp" alt="Trang “3 mô hình dẫn dắt thay đổi”: 8 bước của Kotter, khung 7S của McKinsey và mô hình chuyển đổi của Bridges" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Dẫn dắt đội ngũ qua thay đổi</p></li><li><button class="pg" data-i="2" aria-label="Phóng to trang: Hiểu điều gì khiến đội ngũ đổi hành vi"><img loading="lazy" src="img/pages/thay-doi-hanh-vi.webp" alt="Trang “5 lý thuyết khoa học giúp lãnh đạo thay đổi hành vi đội ngũ”: EAST, thuyết triển vọng, nghịch lý lựa chọn, mô hình Fogg, hiệu ứng sở hữu" width="790" height="1000"><span class="zm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.500" cy="7.500" r="5.500"/><path d="M11.700 11.700L17 17M7.500 5v5M5 7.500h5"/></svg></span></button><p>Hiểu điều gì khiến đội ngũ đổi hành vi</p></li></ul></div>
 <div class="get" id="nhan-sach">
 <form id="q1" novalidate>
@@ -614,8 +613,8 @@ html,body{margin:0}
 <div class="ph"><img loading="lazy" src="img/ca-lop.webp" alt="Cả lớp học cùng chị Ngân Trần cầm chứng nhận hoàn thành, chụp tại The New Leaders" width="1720" height="955"><button type="button" class="seal" data-cert aria-haspopup="dialog" aria-label="ICF Continuing Coach Education, 13 giờ CCE. Xem chứng nhận mẫu"><img loading="lazy" src="img/icf-cce.png" alt="" width="120" height="118"></button></div>
 <div class="tx">
 <p class="eb">BƯỚC TIẾP THEO · LỚP ĐÀO TẠO TRỰC TIẾP</p>
-<h2 id="bh">Đã có khung EQ trên giấy. Cần 2&nbsp;ngày luyện trên tình huống thật?</h2>
-<p class="lead">Đọc hiểu giúp bạn gọi tên vấn đề; để giữ bình tĩnh và phản hồi đúng ngay lúc cuộc họp căng thẳng, bạn cần thực hành có người chỉnh trực tiếp.</p>
+<h2 id="bh">2&nbsp;ngày luyện EQ trên tình huống thật</h2>
+<p class="lead">Sách giúp bạn gọi tên vấn đề. Còn giữ bình tĩnh giữa một cuộc họp căng thẳng thì phải luyện, có người chỉnh trực tiếp.</p>
 <div class="date"><b>16–17/1/2027</b><span>Thứ Bảy và Chủ Nhật, tại TP.HCM</span></div>
 <ul class="fx"><li><span><b>80%</b> thời lượng là thực hành</span></li><li><span>Giảng viên <b>Ngân Trần</b></span></li></ul>
 <button type="button" class="ce" data-cert aria-haspopup="dialog"><img loading="lazy" src="cert/icf-cce-mau.webp" alt="" width="1600" height="1131"><span><b>Nhận chứng nhận 13&nbsp;giờ&nbsp;CCE do ICF công nhận</b><u>Xem chứng nhận mẫu</u></span></button>
@@ -633,7 +632,7 @@ html,body{margin:0}
 <section class="faq" aria-labelledby="fh">
 <div class="q"><div><h2 id="fh">Câu hỏi thường gặp</h2><p class="ask">Cần hỏi thêm:<br><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a></p></div>
 <div><details open><summary><span>Cuốn EQ Handbook có miễn phí không?</span><span class="pm" aria-hidden="true"></span></summary><p>Có. Bạn điền họ tên, email, số điện thoại và chức vụ để mở và tải ngay bản PDF.</p></details>
-<details><summary><span>Tôi có thể chia sẻ cho đội quản lý trong công ty không?</span><span class="pm" aria-hidden="true"></span></summary><p>Hoàn toàn được — bạn có thể gửi link trang này để đồng nghiệp tải trực tiếp và dùng chung trong các buổi họp nội bộ.</p></details>
+<details><summary><span>Tôi có thể chia sẻ cho đội quản lý trong công ty không?</span><span class="pm" aria-hidden="true"></span></summary><p>Được. Bạn gửi link trang này để đồng nghiệp tự tải, rồi dùng chung trong các buổi họp nội bộ.</p></details>
 <details><summary><span>Công ty muốn cử nhóm <span class="nw">3–5 người</span> học Leading with Impact hoặc thiết kế lớp riêng?</span><span class="pm" aria-hidden="true"></span></summary><p>Xem gói nhóm tại <a href="https://thenewleaders.asia/vi/courses/leading-with-impact?utm_source=eq_handbook_lp&amp;utm_medium=web&amp;utm_campaign=lwi_2027&amp;utm_content=faq_course" target="_blank" rel="noopener">trang khóa học</a> hoặc nhắn <a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a> để được tư vấn lịch và xuất hóa đơn doanh nghiệp.</p></details></div></div>
 <div class="get" id="tai-sach">
 <form id="r1" novalidate>
