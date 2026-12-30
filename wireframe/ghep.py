@@ -50,4 +50,30 @@ document.querySelectorAll('a[href="#form"]:not(#jump)').forEach(a=>a.onclick=e=>
 // điền ở form nào thì hai form còn lại có sẵn
 for(const k of ['ten','email','ok','sdt','cv']){const g=['','p-','f-'].map(p=>$(p+k));g.forEach(a=>a.addEventListener('input',()=>g.forEach(b=>{if(b!==a){b.value=a.value;b.checked=a.checked}})))}}
 '''
+ENDPOINT=re.sub(r'(?m)^#.*$','',open('endpoint.txt').read()).strip()   # link /exec của Apps Script
+assert not ENDPOINT or re.fullmatch(r'https://script\.google\.com/macros/s/[\w-]+/exec',ENDPOINT),'endpoint.txt phải là link /exec'
+J+="const ENDPOINT='"+ENDPOINT+"';"+'''
+// gửi đăng ký: Apps Script ghi Google Sheet rồi đưa sang MailerLite
+{const utm=['utm_source','utm_medium','utm_campaign','utm_content'],q=new URLSearchParams(location.search);
+let nguon={};try{nguon=JSON.parse(sessionStorage.eqNguon||'{}')}catch{}
+if(!nguon.ref&&document.referrer&&!document.referrer.startsWith(location.origin))nguon.ref=document.referrer.slice(0,200);
+if(utm.some(k=>q.get(k)))for(const k of utm)nguon[k]=q.get(k)||'';
+try{sessionStorage.eqNguon=JSON.stringify(nguon)}catch{}
+const ma=crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2);   // bấm gửi lại không tạo dòng trùng
+let dang=false;
+window.guiDangKy=async(ten,p,f)=>{
+  if(dang)return;const $=k=>document.getElementById(p+k),nut=f.querySelector('.btn'),loi=f.querySelector('.loi'),chu=nut.innerHTML;
+  if(!ENDPOINT&&['localhost','127.0.0.1'].includes(location.hostname)){location.href='cam-on.html';return}   // xem thử trên máy
+  dang=true;loi.hidden=true;nut.setAttribute('aria-busy','true');nut.textContent='Đang gửi…';
+  const c=new AbortController(),h=setTimeout(()=>c.abort(),30000);
+  try{
+    if(!ENDPOINT)throw 0;
+    const r=await fetch(ENDPOINT,{method:'POST',signal:c.signal,body:new URLSearchParams({...nguon,id:ma,form:ten,name:$('ten').value.trim(),email:$('email').value.trim(),phone:$('sdt').value.trim(),title:$('cv').value,consent:$('ok').checked?'yes':'',website:f.elements.website.value})});
+    if(!(await r.json()).ok)throw 0;
+    addEventListener('pagehide',()=>{nut.innerHTML=chu},{once:true});location.href='cam-on.html';
+  }catch{
+    loi.innerHTML='Chưa gửi được. Bạn thử lại, hoặc nhắn <a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a>.';loi.hidden=false;nut.innerHTML=chu;
+  }finally{clearTimeout(h);dang=false;nut.removeAttribute('aria-busy')}
+}}
+'''
 open('eq-handbook.html','w').write(f'{head}<style>\nhtml,body{{margin:0}}\n{C}</style>\n</head>\n<body>\n{H}<script>\n{J}</script>\n</body></html>')

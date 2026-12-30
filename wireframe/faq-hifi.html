@@ -53,12 +53,13 @@ h3{margin:0;font:700 23px/1.25 var(--d);letter-spacing:-.02em;text-wrap:balance}
 @media(max-width:900px){:root{--x:20px}.faq{padding:56px 20px 48px}.q{grid-template-columns:1fr;gap:28px}h2{font-size:clamp(28px,7.600vw,40px)}.ask{font-size:17px;margin-top:8px}summary{font-size:18px;gap:16px;padding:18px 0}details p{font-size:17px;padding-right:0}.get{margin-top:44px;padding:24px 20px 18px}.ft{flex-wrap:wrap}.ft span{flex:1 0 100%}}
 @media(max-width:700px){.gf{grid-template-columns:1fr;gap:14px}.gf .fi.wide{order:1}.gf .btn{order:2;margin-top:0!important;width:100%;white-space:normal}.gf div.wide:not(.fi){order:3}}
 @media(prefers-reduced-motion:reduce){.sw{animation:none}.pm::after{transition:none}}
+.bay{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.btn[aria-busy=true]{opacity:.7;cursor:progress}.loi{grid-column:1/-1;order:9}.loi a{color:inherit}
 </style>
 </head>
 <body>
 <section class="faq" aria-labelledby="fh">
 <div class="q"><div><h2 id="fh">Câu hỏi thường gặp</h2><p class="ask">Cần hỏi thêm:<br><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a></p></div>
-<div><details open><summary><span>Cuốn EQ Handbook có miễn phí không?</span><span class="pm" aria-hidden="true"></span></summary><p>Có. Bạn điền họ tên, email, số điện thoại và chức vụ để mở và tải ngay bản PDF.</p></details>
+<div><details open><summary><span>Cuốn EQ Handbook có miễn phí không?</span><span class="pm" aria-hidden="true"></span></summary><p>Có. Bạn điền họ tên, email, số điện thoại và chức vụ để nhận bản PDF qua email.</p></details>
 <details><summary><span>Tôi có thể chia sẻ cho đội quản lý trong công ty không?</span><span class="pm" aria-hidden="true"></span></summary><p>Được. Bạn gửi link trang này để đồng nghiệp tự tải, rồi dùng chung trong các buổi họp nội bộ.</p></details>
 <details><summary><span>Công ty muốn cử nhóm <span class="nw">3–5 người</span> học Leading with Impact hoặc thiết kế lớp riêng?</span><span class="pm" aria-hidden="true"></span></summary><p>Xem gói nhóm tại <a href="https://thenewleaders.asia/vi/courses/leading-with-impact?utm_source=eq_handbook_lp&amp;utm_medium=web&amp;utm_campaign=lwi_2027&amp;utm_content=faq_course" target="_blank" rel="noopener">trang khóa học</a> hoặc nhắn <a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a> để được tư vấn lịch và xuất hóa đơn doanh nghiệp.</p></details></div></div>
 <div class="get" id="tai-sach">
@@ -67,11 +68,11 @@ h3{margin:0;font:700 23px/1.25 var(--d);letter-spacing:-.02em;text-wrap:balance}
 <div class="gf"><div class="fi"><label for="f-ten">Họ và tên *</label><input id="f-ten" type="text" autocomplete="name"><p class="er" id="f-ten-e" hidden></p></div><div class="fi"><label for="f-email">Email doanh nghiệp *</label><input id="f-email" type="email" autocomplete="email"><p class="er" id="f-email-e" hidden></p></div><button class="btn">Tải EQ Handbook miễn phí</button>
 <div class="fi wide"><label class="ok"><input id="f-ok" type="checkbox"><span>Tôi đồng ý nhận file PDF và chia sẻ chuyên môn từ The New Leaders.</span></label><p class="er" id="f-ok-e" hidden></p></div></div>
 </form>
-<form id="r2" novalidate hidden>
+<form id="r2" novalidate hidden><div class="bay" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
 <div class="gt"><h3 id="r2h" tabindex="-1">Còn 1 bước để nhận sách</h3><p id="f-who"></p></div>
 <div class="gf"><div class="fi"><label for="f-sdt">Số điện thoại *</label><input id="f-sdt" type="tel" inputmode="tel" autocomplete="tel"><p class="er" id="f-sdt-e" hidden></p></div><div class="fi"><label for="f-cv">Chức vụ *</label><select id="f-cv" autocomplete="organization-title"><option value="">Chọn một</option><option>Quản lý trực tiếp / Senior Manager</option><option>HR Director / L&amp;D Manager</option><option>CEO / Founder / C-level</option><option>Khác</option></select><p class="er" id="f-cv-e" hidden></p></div><button class="btn">Nhận file PDF ngay</button>
 <div class="wide"><button type="button" class="lui" id="f-lui">Sửa họ tên, email</button></div></div>
-</form></div>
+<p class="er loi" role="alert" hidden></p></form></div>
 </section>
 <footer class="ft"><span>© 2026 The New Leaders</span><a href="mailto:info@thenewleaders.asia">info@thenewleaders.asia</a><a href="#" id="cs">Chính sách bảo mật</a></footer>
 <p class="dm" id="dm" role="status" hidden></p>
@@ -81,7 +82,7 @@ const chk=(i,ok,m)=>{$(i+'-e').textContent=m;$(i+'-e').hidden=ok;$(i).setAttribu
 const first=(...a)=>{const b=a.find(x=>!x[1]);if(b)$(b[0]).focus();return !b};
 $('r1').onsubmit=e=>{e.preventDefault();const m=$('f-email').value.trim();if(first(chk('f-ten',$('f-ten').value.trim()!='','Điền họ và tên'),chk('f-email',/^\S+@\S+\.\S+$/.test(m),'Điền email, ví dụ ten@congty.vn'),chk('f-ok',$('f-ok').checked,'Đánh dấu ô này để nhận file'))){$('f-who').textContent='PDF sẽ gửi về '+m;go(2);$('r2h').focus()}};
 // mock-up: chưa gửi dữ liệu đi đâu
-$('r2').onsubmit=e=>{e.preventDefault();const t=$('f-sdt').value.replace(/[^\d+]/g,'');if(first(chk('f-sdt',/^(0|\+?84)\d{9}$/.test(t),'Điền số di động 10 số'),chk('f-cv',$('f-cv').value!='','Chọn chức vụ')))location.href='cam-on.html'};
+$('r2').onsubmit=e=>{e.preventDefault();const t=$('f-sdt').value.replace(/[^\d+]/g,'');if(first(chk('f-sdt',/^(0|\+?84)\d{9}$/.test(t),'Điền số di động 10 số'),chk('f-cv',$('f-cv').value!='','Chọn chức vụ')))(window.guiDangKy||(()=>location.href='cam-on.html'))('Cuối trang','f-',e.target)};
 $('f-lui').onclick=()=>{go(1);$('f-ten').focus()};
 for(const i of ['f-ten','f-email','f-ok','f-sdt','f-cv'])$(i).addEventListener('input',()=>{$(i+'-e').hidden=true;$(i).removeAttribute('aria-invalid')});
 if(location.hash=='#buoc-2'){$('f-who').textContent='PDF sẽ gửi về email vừa điền';go(2)}

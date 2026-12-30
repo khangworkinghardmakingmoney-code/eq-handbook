@@ -1,0 +1,1 @@
+# Dán link /exec của Apps Script vào dòng dưới, rồi chạy python3 ghep.py

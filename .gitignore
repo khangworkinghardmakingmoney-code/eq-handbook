@@ -11,4 +11,12 @@
 wireframe/*
 !wireframe/*-hifi.html
 !wireframe/ghep.py
+!wireframe/endpoint.txt
+!wireframe/cam-on.html
 wireframe/cam-on-hifi.html
+
+# File PDF chỉ gửi qua email, không đưa lên trang công khai
+handbook/
+
+# Có mã file Google Sheet chứa thông tin khách, repo này công khai nên chỉ giữ trên máy
+google-apps-script/
