@@ -1,1 +1,2 @@
 # Dán link /exec của Apps Script vào dòng dưới, rồi chạy python3 ghep.py
+https://script.google.com/macros/s/AKfycbzzzmMPO4_cyXO7Xhn16RLtK4Q6eBt7I8NNsrnURU0rQ1CLZ7O9hKZVaarxo4tgLDICsA/exec
