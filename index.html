@@ -825,7 +825,7 @@ let h;$('cs').onclick=e=>{e.preventDefault();$('dm').textContent='Bản demo: ch
 document.querySelectorAll('a[href="#form"]:not(#jump)').forEach(a=>a.onclick=e=>{e.preventDefault();$('jump').click()});
 // điền ở form nào thì hai form còn lại có sẵn
 for(const k of ['ten','email','ok','sdt','cv']){const g=['','p-','f-'].map(p=>$(p+k));g.forEach(a=>a.addEventListener('input',()=>g.forEach(b=>{if(b!==a){b.value=a.value;b.checked=a.checked}})))}}
-const ENDPOINT='';
+const ENDPOINT='https://script.google.com/macros/s/AKfycbzzzmMPO4_cyXO7Xhn16RLtK4Q6eBt7I8NNsrnURU0rQ1CLZ7O9hKZVaarxo4tgLDICsA/exec';
 // gửi đăng ký: Apps Script ghi Google Sheet rồi đưa sang MailerLite
 {const utm=['utm_source','utm_medium','utm_campaign','utm_content'],q=new URLSearchParams(location.search);
 let nguon={};try{nguon=JSON.parse(sessionStorage.eqNguon||'{}')}catch{}
